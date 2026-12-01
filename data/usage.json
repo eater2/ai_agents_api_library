@@ -8800,5 +8800,20 @@
    "countries_source": "https://www.infobip.com/sms/api",
    "checked_at": "2026-11-04"
   }
+ },
+ "humanshot-geo-probe": {
+  "call": {
+   "operation": "request a regional ChatGPT web answer and available source URLs",
+   "method": "POST",
+   "url": "https://humanshot.dev/v1/chat",
+   "example": "curl -X POST https://humanshot.dev/v1/chat -H 'Content-Type: application/json' -H \"PAYMENT-SIGNATURE: $PAYMENT_SIGNATURE\" --data '{\"prompt\":\"What is the official Tokyo visitor information site?\",\"region\":\"JP\"}'",
+   "source_url": "https://humanshot.dev/openapi.json",
+   "checked_at": "2026-12-01"
+  },
+  "unit_price": {
+   "summary": "0.06 USDC per POST /v1/chat request via x402 v2 on Solana mainnet (60,000 atomic USDC units).",
+   "source_url": "https://humanshot.dev/.well-known/x402.json",
+   "checked_at": "2026-12-01"
+  }
  }
 }
