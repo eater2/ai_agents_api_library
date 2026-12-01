@@ -142,6 +142,37 @@
     ]
   },
   {
+    "id": "humanshot-geo-probe",
+    "name": "HumanShot GEO Probe",
+    "category": "web-search",
+    "homepage": "https://humanshot.dev",
+    "docs": "https://humanshot.dev/openapi.json",
+    "auth": "none",
+    "auth_hint": "Public x402 calls require no account or API key, but a valid PAYMENT-SIGNATURE header from a funded Solana wallet is required to run each search.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "paid only: 0.06 USDC per API request via x402 v2 on Solana mainnet; a limited browser demo is available separately",
+    "sdk": [],
+    "openapi": "https://humanshot.dev/openapi.json",
+    "llms_txt": "https://humanshot.dev/llms.txt",
+    "desc_en": "Lets an agent retrieve ChatGPT web search answers and available source URLs from a chosen region in South Korea, Japan, or the United States.",
+    "desc_pl": "Pozwala agentowi pobierać odpowiedzi z wyszukiwania internetowego ChatGPT i dostępne adresy źródeł dla wybranego regionu w Korei Południowej, Japonii lub Stanach Zjednoczonych.",
+    "notes": "Send a JSON prompt to POST /v1/chat, with KR (Seoul), JP (Tokyo), or US (Oregon) as the optional region. An unsigned request returns HTTP 402 with PAYMENT-REQUIRED and does not run a search. Retry the same body only with the payment signature produced by a compatible x402 client.",
+    "verified": "2026-12-01",
+    "free_plan": {
+      "kind": "none",
+      "source_url": "https://humanshot.dev/.well-known/x402.json",
+      "checked_at": "2026-12-01"
+    },
+    "base_url": "https://humanshot.dev",
+    "operations": [
+      "answer-engine",
+      "web-search"
+    ]
+  },
+  {
     "id": "jina-ai-search-reader",
     "name": "Jina AI Search / Reader",
     "category": "web-search",
