@@ -15889,6 +15889,50 @@
     }
   },
   {
+    "id": "revenue-scout",
+    "name": "Revenue Scout",
+    "category": "social-media",
+    "homepage": "https://revenuescout.ai/",
+    "docs": "https://revenuescout.ai/product/agents",
+    "auth": "api_key",
+    "auth_hint": "Scoped API key created in Revenue Scout under Settings → API & MCP, sent as Authorization: Bearer <REVENUE_SCOUT_API_KEY>.",
+    "mcp": {
+      "type": "official",
+      "url": "https://revenuescout.ai/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://revenuescout.ai/api/mcp",
+      "tools": [
+        "rs_read_capabilities",
+        "rs_read_prospects"
+      ],
+      "source_url": "https://revenuescout.ai/product/agents",
+      "checked_at": "2026-12-03"
+    },
+    "free_tier": "trial: 2,000 one-time welcome credits per verified customer, no payment card; no recurring free credit refill",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Read vetted social media leads, original posts, and prepared replies for the brands your Revenue Scout key can access.",
+    "desc_pl": "Odczytuje zweryfikowane szanse sprzedażowe z mediów społecznościowych, oryginalne posty i szkice odpowiedzi dla marek dostępnych przy użyciu klucza Revenue Scout.",
+    "notes": "Reading saved leads does not start a search. New searches use credits and require separate authorization. Publish social replies from your own account after review.",
+    "verified": "2026-12-03",
+    "free_plan": {
+      "kind": "trial",
+      "requires_card": false,
+      "quota": "2,000 welcome credits per verified customer",
+      "period": "one_time",
+      "source_url": "https://revenuescout.ai/pricing",
+      "checked_at": "2026-12-03"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer $REVENUE_SCOUT_API_KEY",
+      "source_url": "https://revenuescout.ai/product/agents",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
     "id": "tiktok-api",
     "name": "TikTok API",
     "category": "social-media",
