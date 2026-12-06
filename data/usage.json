@@ -8800,5 +8800,19 @@
    "countries_source": "https://www.infobip.com/sms/api",
    "checked_at": "2026-11-04"
   }
+ },
+ "giky-api": {
+  "call": {
+   "operation": "read the public model catalog",
+   "method": "GET",
+   "url": "https://gikyapi.com/api/catalog",
+   "example": "curl -fsS https://gikyapi.com/api/catalog",
+   "response_fields": [
+    "currency",
+    "models"
+   ],
+   "source_url": "https://gikyapi.com/docs/#section-3",
+   "checked_at": "2026-12-06"
+  }
  }
 }

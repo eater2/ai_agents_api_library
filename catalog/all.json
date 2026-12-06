@@ -9509,6 +9509,58 @@
     }
   },
   {
+    "id": "giky-api",
+    "name": "Giky API",
+    "category": "video-generation",
+    "homepage": "https://gikyapi.com/",
+    "docs": "https://gikyapi.com/docs/#section-3",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <GIKY_API_KEY> for generation jobs. GET /api/catalog needs no credential.",
+    "mcp": {
+      "type": "none",
+      "url": null,
+      "domain_verified": null,
+      "kind": "none",
+      "config": null
+    },
+    "free_tier": "paid only for generation using prepaid balance. The public read-only model catalog is free and needs no key or account.",
+    "sdk": [],
+    "openapi": "https://gikyapi.com/openapi.json",
+    "llms_txt": null,
+    "desc_en": "Read model parameters, USD prices, and availability, then submit asynchronous image or video generation jobs through REST.",
+    "notes": "GET /api/catalog can be used to compare model configurations before funding an account. Generation requires sufficient prepaid balance.",
+    "verified": "2026-12-06",
+    "base_url": "https://gikyapi.com",
+    "operations": [
+      "text-to-image",
+      "image-to-image",
+      "text-to-video",
+      "image-to-video"
+    ],
+    "async_jobs": {
+      "value": true,
+      "how": "Submit via POST /v1/tasks and poll GET /v1/tasks/{id}.",
+      "source_url": "https://gikyapi.com/docs/#section-3"
+    },
+    "no_auth": false,
+    "call": {
+      "operation": "read the public model catalog",
+      "method": "GET",
+      "url": "https://gikyapi.com/api/catalog",
+      "example": "curl -fsS https://gikyapi.com/api/catalog",
+      "response_fields": [
+        "currency",
+        "models"
+      ],
+      "source_url": "https://gikyapi.com/docs/#section-3",
+      "checked_at": "2026-12-06"
+    },
+    "has_free_tier": false,
+    "has_trial": false,
+    "no_card": false,
+    "stale": false
+  },
+  {
     "id": "google-veo-gemini-api-vertex-ai",
     "name": "Google Veo (Gemini API / Vertex AI)",
     "category": "video-generation",
