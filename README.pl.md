@@ -11,22 +11,22 @@
 <table align="right" width="300">
 <tr><th colspan="2" align="center">AI Agents API Library</th></tr>
 <tr><td><b>Typ</b></td><td>katalog API i MCP</td></tr>
-<tr><td><b>Wpisy</b></td><td>340</td></tr>
+<tr><td><b>Wpisy</b></td><td>341</td></tr>
 <tr><td><b>Kategorie</b></td><td>30</td></tr>
-<tr><td><b>Oficjalne serwery MCP</b></td><td>238</td></tr>
+<tr><td><b>Oficjalne serwery MCP</b></td><td>239</td></tr>
 <tr><td><b>Języki</b></td><td>angielski, polski</td></tr>
 <tr><td><b>Format</b></td><td>JSON, Markdown, HTML, llms.txt</td></tr>
-<tr><td><b>Ostatnie sprawdzenie</b></td><td>2026-11-04</td></tr>
+<tr><td><b>Ostatnie sprawdzenie</b></td><td>2026-12-10</td></tr>
 <tr><td><b>Licencja</b></td><td>CC BY 4.0 (dane), MIT (kod)</td></tr>
 </table>
 
-**AI Agents API Library** (pol. *API dostępne dla agentów AI*) to otwarty, dwujęzyczny (angielski/polski) katalog **340 usług** (każda z datą ostatniego sprawdzenia) w **30 kategoriach**, z których autonomiczny agent AI — np. Claude, ChatGPT, Gemini lub własny agent LLM — może korzystać **bez udziału człowieka**, po jednorazowym kroku wykonanym przez człowieka: rejestracji konta i przekazaniu agentowi **klucza API**, **tokenu OAuth** lub połączenia z **serwerem MCP (Model Context Protocol)**. Każdy wpis zawiera adres dokumentacji, metodę uwierzytelniania, dostępność oficjalnego lub społecznościowego serwera MCP oraz darmowy limit. Nie jest to spis produktów z „AI” w nazwie — kryterium jest możliwość obsługi przez agenta, a nie marketing.
+**AI Agents API Library** (pol. *API dostępne dla agentów AI*) to otwarty, dwujęzyczny (angielski/polski) katalog **341 usług** (każda z datą ostatniego sprawdzenia) w **30 kategoriach**, z których autonomiczny agent AI — np. Claude, ChatGPT, Gemini lub własny agent LLM — może korzystać **bez udziału człowieka**, po jednorazowym kroku wykonanym przez człowieka: rejestracji konta i przekazaniu agentowi **klucza API**, **tokenu OAuth** lub połączenia z **serwerem MCP (Model Context Protocol)**. Każdy wpis zawiera adres dokumentacji, metodę uwierzytelniania, dostępność oficjalnego lub społecznościowego serwera MCP oraz darmowy limit. Nie jest to spis produktów z „AI” w nazwie — kryterium jest możliwość obsługi przez agenta, a nie marketing.
 
 ## Spis treści
 
 1. [Kryteria włączenia](#kryteria-włączenia)
 2. [Legenda](#legenda)
-3. [Wyszukiwanie w sieci](#wyszukiwanie-w-sieci) (14) · [Scraping i crawlowanie stron](#scraping-i-crawlowanie-stron) (12) · [Automatyzacja przeglądarki i przeglądarki w chmurze](#automatyzacja-przeglądarki-i-przeglądarki-w-chmurze) (7) · [Wiedza i dane naukowe](#wiedza-i-dane-naukowe) (19) · [Generowanie i edycja obrazów](#generowanie-i-edycja-obrazów) (10) · [Generowanie i edycja wideo](#generowanie-i-edycja-wideo) (14) · [Mowa i audio](#mowa-i-audio) (13) · [Generowanie muzyki](#generowanie-muzyki) (6) · [Generowanie 3D i modele](#generowanie-3d-i-modele) (6) · [Architektura, CAD i BIM](#architektura-cad-i-bim) (8) · [Diagramy i architektura oprogramowania](#diagramy-i-architektura-oprogramowania) (8) · [Projektowanie i UI](#projektowanie-i-ui) (6) · [Dokumenty, OCR i prezentacje](#dokumenty-ocr-i-prezentacje) (14) · [Tłumaczenie i język](#tłumaczenie-i-język) (6) · [Piaskownice do uruchamiania kodu](#piaskownice-do-uruchamiania-kodu) (11) · [Platformy deweloperskie i DevOps](#platformy-deweloperskie-i-devops) (13) · [Chmura i hosting](#chmura-i-hosting) (11) · [Bazy danych](#bazy-danych) (12) · [Wyszukiwanie wektorowe, pamięć i RAG](#wyszukiwanie-wektorowe-pamięć-i-rag) (9) · [E-mail, czat zespołowy i powiadomienia](#e-mail-czat-zespołowy-i-powiadomienia) (10) · [SMS i komunikatory](#sms-i-komunikatory) (12) · [Agenci głosowi i telefonia](#agenci-głosowi-i-telefonia) (9) · [Produktywność i praca zespołowa](#produktywność-i-praca-zespołowa) (17) · [CRM, obsługa klienta i marketing](#crm-obsługa-klienta-i-marketing) (8) · [Media społecznościowe](#media-społecznościowe) (10) · [Mapy, geolokalizacja i pogoda](#mapy-geolokalizacja-i-pogoda) (18) · [Finanse, płatności i dane rynkowe](#finanse-płatności-i-dane-rynkowe) (16) · [E-commerce](#e-commerce) (8) · [Platformy automatyzacji i integracji](#platformy-automatyzacji-i-integracji) (15) · [API modeli i inferencja](#api-modeli-i-inferencja) (18)
+3. [Wyszukiwanie w sieci](#wyszukiwanie-w-sieci) (14) · [Scraping i crawlowanie stron](#scraping-i-crawlowanie-stron) (12) · [Automatyzacja przeglądarki i przeglądarki w chmurze](#automatyzacja-przeglądarki-i-przeglądarki-w-chmurze) (7) · [Wiedza i dane naukowe](#wiedza-i-dane-naukowe) (19) · [Generowanie i edycja obrazów](#generowanie-i-edycja-obrazów) (10) · [Generowanie i edycja wideo](#generowanie-i-edycja-wideo) (15) · [Mowa i audio](#mowa-i-audio) (13) · [Generowanie muzyki](#generowanie-muzyki) (6) · [Generowanie 3D i modele](#generowanie-3d-i-modele) (6) · [Architektura, CAD i BIM](#architektura-cad-i-bim) (8) · [Diagramy i architektura oprogramowania](#diagramy-i-architektura-oprogramowania) (8) · [Projektowanie i UI](#projektowanie-i-ui) (6) · [Dokumenty, OCR i prezentacje](#dokumenty-ocr-i-prezentacje) (14) · [Tłumaczenie i język](#tłumaczenie-i-język) (6) · [Piaskownice do uruchamiania kodu](#piaskownice-do-uruchamiania-kodu) (11) · [Platformy deweloperskie i DevOps](#platformy-deweloperskie-i-devops) (13) · [Chmura i hosting](#chmura-i-hosting) (11) · [Bazy danych](#bazy-danych) (12) · [Wyszukiwanie wektorowe, pamięć i RAG](#wyszukiwanie-wektorowe-pamięć-i-rag) (9) · [E-mail, czat zespołowy i powiadomienia](#e-mail-czat-zespołowy-i-powiadomienia) (10) · [SMS i komunikatory](#sms-i-komunikatory) (12) · [Agenci głosowi i telefonia](#agenci-głosowi-i-telefonia) (9) · [Produktywność i praca zespołowa](#produktywność-i-praca-zespołowa) (17) · [CRM, obsługa klienta i marketing](#crm-obsługa-klienta-i-marketing) (8) · [Media społecznościowe](#media-społecznościowe) (10) · [Mapy, geolokalizacja i pogoda](#mapy-geolokalizacja-i-pogoda) (18) · [Finanse, płatności i dane rynkowe](#finanse-płatności-i-dane-rynkowe) (16) · [E-commerce](#e-commerce) (8) · [Platformy automatyzacji i integracji](#platformy-automatyzacji-i-integracji) (15) · [API modeli i inferencja](#api-modeli-i-inferencja) (18)
 4. [Powiązane katalogi i rejestry](#powiązane-katalogi-i-rejestry)
 5. [Współtworzenie](#współtworzenie)
 6. [Zobacz też](#zobacz-też)
@@ -148,7 +148,7 @@
 
 ## Generowanie i edycja wideo
 
-*Modele tekst/obraz-na-wideo, mówiące awatary, programowe renderowanie wideo i hosting.* — 14 usług. JSON: [`catalog/video-generation.json`](catalog/video-generation.json)
+*Modele tekst/obraz-na-wideo, mówiące awatary, programowe renderowanie wideo i hosting.* — 15 usług. JSON: [`catalog/video-generation.json`](catalog/video-generation.json)
 
 | Usługa | Co agent może zrobić | Autoryzacja | MCP | Darmowy limit | Dokumentacja |
 |---|---|---|:-:|---|---|
@@ -166,6 +166,7 @@
 | [Shotstack API](https://shotstack.io) | Buduje harmonogramy Edit JSON, aby programistycznie renderować i edytować wideo, obrazy i audio z szablonów. | klucz API | [✅](https://mcp.shotstack.io/) | Trial: 10 free credits one-time (valid 30 days), then pay-as-you-go or subscription; stage sandbox (https://api.shotstack.io/edit/stage) for development, v1 production without watermarks | [dokumentacja](https://shotstack.io/docs/api/) |
 | [Synthesia API](https://www.synthesia.io)<br>⭐⭐⭐⭐⭐ **5.0**/5 · [1 opinia](https://sourceforge.net/software/product/Synthesia/ "SourceForge") | Generuje wideo z AI-awatarami mówiącymi tekst ze skryptu przez REST API; obsługuje własne awatary i głosy. | klucz API | [✅](https://mcp.synthesia.io/mcp) | Paid only; API access requires the Creator plan or above | [dokumentacja](https://docs.synthesia.io/reference/introduction) |
 | [Tavus API](https://www.tavus.io)<br>[![npm tavus 124 downloads per month](https://img.shields.io/badge/npm-124%2Fmies.-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/tavus) | Tworzy cyfrowe replikas wideo AI i agentów wideo w rozmowie w czasie rzeczywistym (CVI) przez REST API. | klucz API | [✅](https://mcp.tavus.io/mcp) | 🆓 Free tier: Free plan with 25 min of conversational video and 5 min of video generation per month, full API access, 25 stock replicas; Starter $59/mo | [dokumentacja](https://docs.tavus.io/api-reference/overview) |
+| [Vidmoat API](https://www.vidmoat.com) | Pozwala agentowi importować materiał, edytować wielościeżkową oś czasu, transkrybować, generować mowę i renderować pliki MP4 w hostowanym edytorze wideo AI przez REST lub zdalny serwer MCP. | klucz API | [✅](https://api.vidmoat.com/api/mcp) | paid only for live keys: test keys are free on every plan; live keys need the Studio plan ($49/month) | [dokumentacja](https://developer.vidmoat.com/developer/docs/build) |
 
 ## Mowa i audio
 
@@ -635,6 +636,6 @@ Początkowa lista kandydatów została zebrana z:
 4. [abitwise — AI-tools](https://github.com/abitwise/AI-tools)
 5. [Sylus — Top-rated connectors for AI tool integrations](https://www.sylus.ai/feeds/blog/top-rated-connectors-ai-tool-integrations)
 
-<sub>Wygenerowano z data/catalog.json dnia 2026-11-04.</sub>
+<sub>Wygenerowano z data/catalog.json dnia 2026-12-10.</sub>
 
 <!-- keywords: AI agent tools, agent-accessible APIs, MCP servers list, Model Context Protocol directory, tool calling APIs, LLM tools catalog, API keys for agents, Claude tools, ChatGPT actions, function calling, katalog API dla agentów AI, serwery MCP -->
