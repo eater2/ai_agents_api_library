@@ -4626,6 +4626,43 @@
     ]
   },
   {
+    "id": "vidmoat-api",
+    "name": "Vidmoat API",
+    "category": "video-generation",
+    "homepage": "https://www.vidmoat.com",
+    "docs": "https://developer.vidmoat.com/developer/docs/build",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <VIDMOAT_API_KEY> (key prefix vmk_)",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.vidmoat.com/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.vidmoat.com/api/mcp",
+      "covers_full_api": false,
+      "source_url": "https://developer.vidmoat.com/developer/docs/build",
+      "checked_at": "2026-12-10"
+    },
+    "free_tier": "paid only for live keys: test keys are free on every plan; live keys need the Studio plan ($49/month)",
+    "sdk": [],
+    "openapi": "https://api.vidmoat.com/openapi.json",
+    "llms_txt": null,
+    "desc_en": "Lets an agent import footage, edit a multi-track timeline, transcribe, generate speech and render MP4s on a hosted AI video editor via REST or a remote MCP server.",
+    "desc_pl": "Pozwala agentowi importować materiał, edytować wielościeżkową oś czasu, transkrybować, generować mowę i renderować pliki MP4 w hostowanym edytorze wideo AI przez REST lub zdalny serwer MCP.",
+    "notes": "Hosted service. Test keys work on every plan; live keys and live MCP need Studio or above. MCP auth is OAuth or a Bearer API key minted at https://www.vidmoat.com/dashboard/api.",
+    "verified": "2026-12-10",
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <VIDMOAT_API_KEY>",
+      "source_url": "https://api.vidmoat.com/openapi.json",
+      "checked_at": "2026-12-10"
+    },
+    "base_url": "https://api.vidmoat.com/v1",
+    "operations": [
+      "video-editing"
+    ]
+  },
+  {
     "id": "amazon-polly-amazon-transcribe-aws",
     "name": "Amazon Polly / Amazon Transcribe (AWS)",
     "category": "audio-speech",
