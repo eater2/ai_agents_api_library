@@ -25546,6 +25546,67 @@
     }
   },
   {
+    "id": "rixl-api",
+    "name": "Rixl API",
+    "category": "cloud-hosting",
+    "homepage": "https://rixl.com",
+    "docs": "https://developers.rixl.com",
+    "auth": "api_key",
+    "auth_hint": "X-API-Key: <api_key> (or Authorization: Bearer <jwt>)",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.rixl.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.rixl.com/mcp",
+      "source_url": "https://developers.rixl.com/llms.txt",
+      "checked_at": "2026-12-10",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": null
+    },
+    "free_tier": "Free tier ($0/month): 50 GB video storage, 1 GB image storage, up to 3 team members, 100 API calls/hour",
+    "sdk": [
+      "typescript",
+      "javascript"
+    ],
+    "openapi": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
+    "llms_txt": "https://developers.rixl.com/llms.txt",
+    "desc_en": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.",
+    "notes": "Hosted Streamable HTTP MCP endpoint at https://api.rixl.com/mcp using X-API-Key header.",
+    "verified": "2026-12-10",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "50 GB video storage, 1 GB image storage, 100 API calls/hour",
+      "period": "month",
+      "source_url": "https://rixl.com/pricing",
+      "checked_at": "2026-12-10"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "X-API-Key",
+      "format": "X-API-Key: <API_KEY>",
+      "source_url": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
+      "checked_at": "2026-12-10"
+    },
+    "base_url": "https://api.rixl.com",
+    "rate_limits": {
+      "summary": "Free tier includes 100 API calls/hour",
+      "source_url": "https://rixl.com/pricing",
+      "checked_at": "2026-12-10"
+    },
+    "operations": [
+      "video-hosting",
+      "image-editing"
+    ],
+    "no_auth": false,
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": true,
+    "stale": false
+  },
+  {
     "id": "tencent-edgeone-pages",
     "name": "Tencent EdgeOne Pages (Makers)",
     "category": "cloud-hosting",
