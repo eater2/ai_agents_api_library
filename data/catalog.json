@@ -20403,5 +20403,64 @@
       "how": "Batch API: create batch, add requests, poll batch status until num_pending is 0",
       "source_url": "https://docs.x.ai/developers/advanced-api-usage/batch-api"
     }
+  },
+  {
+    "id": "burrowser",
+    "name": "Burrowser",
+    "category": "browser-automation",
+    "homepage": "https://burrowser.com",
+    "docs": "https://burrowser.com/agents/claude-code",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <BURROWSER_TOKEN>; the token is shown in the Burrowser app",
+    "mcp": {
+      "type": "official",
+      "url": "https://github.com/burrowser-oss/burrowser",
+      "maintainer": "vendor",
+      "remote_url": null,
+      "repo": "https://github.com/burrowser-oss/burrowser",
+      "tools": [
+        "list_profiles",
+        "open_profile",
+        "navigate",
+        "read_page",
+        "click",
+        "fill",
+        "screenshot",
+        "request_human",
+        "close_profile"
+      ],
+      "covers_full_api": true,
+      "source_url": "https://github.com/burrowser-oss/burrowser/blob/main/crates/burrowser-core/src/mcp.rs",
+      "checked_at": "2026-12-12"
+    },
+    "free_tier": "free plan: one browser at a time, unlimited local profiles, needs a free Burrowser account; paid plans from $9.99/month",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Lets an agent open a signed-in browser profile on the user's computer, navigate, read, click, fill and screenshot pages, and hand sign-ins, CAPTCHAs and payments to the person, through a local MCP server.",
+    "desc_pl": "Pozwala agentowi otworzyć zalogowany profil przeglądarki na komputerze użytkownika, nawigować, czytać strony, klikać, wypełniać pola i robić zrzuty ekranu, a logowania, CAPTCHA i płatności przekazywać człowiekowi, przez lokalny serwer MCP.",
+    "notes": "Desktop app for Mac, Windows and Linux; the MCP server runs locally at http://127.0.0.1:47800/mcp (Streamable HTTP) only while the app is running and signed in. Each profile has its own engine-level fingerprint, proxy and timezone. A tool call that needs a person waits up to 10 minutes while the user is notified; payments and posts are always left to the person. Desktop code is Apache-2.0; the browser engine is a closed-source binary.",
+    "verified": "2026-12-12",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": null,
+      "quota": "1 browser at a time, unlimited local profiles",
+      "period": null,
+      "source_url": "https://burrowser.com/pricing",
+      "checked_at": "2026-12-12"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "in": "header",
+      "name": "Authorization",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <BURROWSER_TOKEN>",
+      "source_url": "https://burrowser.com/agents/claude-code",
+      "checked_at": "2026-12-12"
+    },
+    "operations": [
+      "browser-automation",
+      "screenshot"
+    ]
   }
 ]
