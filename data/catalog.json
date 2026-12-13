@@ -15269,6 +15269,31 @@
     ]
   },
   {
+    "id": "lead-scorer-mcp",
+    "name": "Lead Scorer MCP",
+    "category": "crm-support-marketing",
+    "homepage": "https://lead-scorer.com/mcp-server",
+    "docs": "https://lead-scorer.com/docs/mcp",
+    "auth": "oauth2",
+    "auth_hint": "The MCP client opens the OAuth sign-in for the Lead Scorer workspace.",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.lead-scorer.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.lead-scorer.com/mcp",
+      "source_url": "https://lead-scorer.com/docs/mcp",
+      "checked_at": "2026-12-13"
+    },
+    "free_tier": "free CRM plan with standard MCP access; some enrichment tools consume credits",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Monitor market posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities through closing in a shared B2B workspace.",
+    "desc_pl": "Monitoruj wpisy i komentarze, planuj zatwierdzone publikacje na LinkedInie, oceniaj potencjalnych klientów i śledź szanse sprzedażowe aż do zamknięcia w firmowej przestrzeni CRM.",
+    "notes": "The MCP uses Streamable HTTP. Scheduling approved content requires the appropriate workspace permissions. Companion plugin: https://lead-scorer.com/plugin",
+    "verified": "2026-12-13"
+  },
+  {
     "id": "mailchimp-marketing-api",
     "name": "Mailchimp Marketing API",
     "category": "crm-support-marketing",

@@ -8800,5 +8800,16 @@
    "countries_source": "https://www.infobip.com/sms/api",
    "checked_at": "2026-11-04"
   }
+ },
+ "lead-scorer-mcp": {
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://mcp.lead-scorer.com/mcp",
+   "headers": null,
+   "oauth": true,
+   "docs_only": false,
+   "source_url": "https://lead-scorer.com/docs/mcp",
+   "checked_at": "2026-12-13"
+  }
  }
 }

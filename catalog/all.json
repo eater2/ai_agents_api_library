@@ -38488,6 +38488,46 @@
     "reviews_url": "https://raw.githubusercontent.com/eater2/ai_agents_api_library/main/catalog/reviews/klaviyo-api.json"
   },
   {
+    "id": "lead-scorer-mcp",
+    "name": "Lead Scorer MCP",
+    "category": "crm-support-marketing",
+    "homepage": "https://lead-scorer.com/mcp-server",
+    "docs": "https://lead-scorer.com/docs/mcp",
+    "auth": "oauth2",
+    "auth_hint": "The MCP client opens the OAuth sign-in for the Lead Scorer workspace.",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.lead-scorer.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.lead-scorer.com/mcp",
+      "source_url": "https://lead-scorer.com/docs/mcp",
+      "checked_at": "2026-12-13",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": {
+        "transport": "streamable-http",
+        "url": "https://mcp.lead-scorer.com/mcp",
+        "headers": null,
+        "oauth": true,
+        "docs_only": false,
+        "source_url": "https://lead-scorer.com/docs/mcp",
+        "checked_at": "2026-12-13"
+      }
+    },
+    "free_tier": "free CRM plan with standard MCP access; some enrichment tools consume credits",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Monitor market posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities through closing in a shared B2B workspace.",
+    "notes": "The MCP uses Streamable HTTP. Scheduling approved content requires the appropriate workspace permissions. Companion plugin: https://lead-scorer.com/plugin",
+    "verified": "2026-12-13",
+    "no_auth": false,
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": false,
+    "stale": false
+  },
+  {
     "id": "mailchimp-marketing-api",
     "name": "Mailchimp Marketing API",
     "category": "crm-support-marketing",
