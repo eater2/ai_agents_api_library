@@ -56,11 +56,18 @@
     "desc_pl": "Katalog ponad 21800 serwerów MCP aktualizowany codziennie; jego API REST typu Sub-Registry (wymaga klucza API) pozwala agentom listować i wyszukiwać serwery."
   },
   {
+    "name": "Datacircle",
+    "url": "https://datacircle.dev",
+    "machine_readable_url": "https://datacircle.dev/datacircle.json",
+    "desc_en": "A directory and benchmark of go-to-market (sales and marketing data) APIs, compared plan by plan; the whole dataset downloads as JSON or CSV and a hosted MCP server (https://api.datacircle.dev/mcp) searches it without a key.",
+    "desc_pl": "Katalog i porównanie API go-to-market (dane sprzedażowe i marketingowe) plan po planie; cały zbiór można pobrać jako JSON lub CSV, a hostowany serwer MCP (https://api.datacircle.dev/mcp) przeszukuje go bez klucza."
+  },
+  {
     "name": "Roopedia",
     "url": "https://roopedia.com/mcp",
     "machine_readable_url": "https://roopedia.com/api/tools",
-    "desc_en": "A bilingual (EN/FR) directory of 786+ AI tools and MCP servers with pricing tier breakdowns and security notes; agents can query its unauthenticated REST API (/api/tools and /api/stats) by keyword, category, or free tier.",
-    "desc_pl": "Dwujęzyczny (EN/FR) katalog ponad 786 narzędzi AI i serwerów MCP z zestawieniem cen oraz notatkami bezpieczeństwa; agenci mogą odpytywać jego niewymagające uwierzytelniania API REST (/api/tools i /api/stats) według słów kluczowych, kategorii lub darmowego planu."
+    "desc_en": "A bilingual (EN/FR) directory of 1,300+ AI tools with pricing tiers, plus about 40 MCP servers; agents can query its REST API (/api/tools, /api/stats) without a key.",
+    "desc_pl": "Dwujęzyczny (EN/FR) katalog ponad 1300 narzędzi AI z progami cenowymi oraz ok. 40 serwerów MCP; agenci mogą odpytywać jego API REST (/api/tools, /api/stats) bez klucza."
   },
   {
     "name": "llms.txt convention / directory",
