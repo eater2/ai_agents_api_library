@@ -8743,5 +8743,16 @@
    "source_url": "https://revenuescout.ai/product/agents",
    "checked_at": "2026-12-03"
   }
+ },
+ "lead-scorer-mcp": {
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://mcp.lead-scorer.com/mcp",
+   "headers": null,
+   "oauth": true,
+   "docs_only": false,
+   "source_url": "https://lead-scorer.com/docs/mcp",
+   "checked_at": "2026-12-13"
+  }
  }
 }
