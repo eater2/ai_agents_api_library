@@ -1832,66 +1832,6 @@
    "fetched_at": "2026-12-14T22:51Z"
   }
  ],
- "chroma-cloud": [
-  {
-   "source": "github",
-   "repo": "chroma-core/chroma-mcp",
-   "stars": 605,
-   "forks": 124,
-   "pushed_at": "2025-09-17",
-   "archived": false,
-   "url": "https://github.com/chroma-core/chroma-mcp",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "npm",
-   "package": "chromadb",
-   "downloads_month": 1253187,
-   "url": "https://www.npmjs.com/package/chromadb",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "pypi",
-   "package": "chromadb",
-   "downloads_month": 7171734,
-   "url": "https://pypi.org/project/chromadb/",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "github_issues",
-   "repo": "chroma-core/chroma-mcp",
-   "role": "mcp",
-   "open": 23,
-   "resolved": 14,
-   "not_planned": 1,
-   "resolved_pct": 38,
-   "median_days_to_fix": 1.0,
-   "fix_sample": 1,
-   "opened_90d": 6,
-   "closed_90d": 0,
-   "issue_health": 52,
-   "archived": false,
-   "url": "https://github.com/chroma-core/chroma-mcp/issues",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "github_issues",
-   "repo": "chroma-core/chroma",
-   "role": "sdk",
-   "open": 401,
-   "resolved": 1341,
-   "not_planned": 11,
-   "resolved_pct": 77,
-   "median_days_to_fix": 111.9,
-   "fix_sample": 67,
-   "opened_90d": 59,
-   "closed_90d": 2,
-   "issue_health": 36,
-   "archived": false,
-   "url": "https://github.com/chroma-core/chroma/issues",
-   "fetched_at": "2026-12-14T22:51Z"
-  }
- ],
  "circleci-api": [
   {
    "source": "sourceforge",

@@ -299,15 +299,6 @@
   ],
   "checked_at": "2026-10-14"
  },
- "chroma-cloud": {
-  "npm": [
-   "chromadb"
-  ],
-  "pypi": [
-   "chromadb"
-  ],
-  "checked_at": "2026-10-14"
- },
  "clickhouse-cloud": {
   "npm": [
    "@clickhouse/client"

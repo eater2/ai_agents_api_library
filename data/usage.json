@@ -1073,45 +1073,6 @@
    "checked_at": "2026-09-24"
   }
  },
- "chroma-cloud": {
-  "mcp_config": {
-   "transport": "stdio",
-   "command": "uvx",
-   "args": [
-    "chroma-mcp",
-    "--client-type",
-    "cloud"
-   ],
-   "env": [
-    "CHROMA_TENANT",
-    "CHROMA_DATABASE",
-    "CHROMA_API_KEY"
-   ],
-   "docs_only": false,
-   "source_url": "https://github.com/chroma-core/chroma-mcp#usage-with-claude-desktop",
-   "checked_at": "2026-09-24"
-  },
-  "call": {
-   "operation": "query a collection by embedding",
-   "method": "POST",
-   "url": "https://api.trychroma.com/api/v2/tenants/{tenant}/databases/{database}/collections/{collection_id}/query",
-   "example": "curl -X POST https://api.trychroma.com/api/v2/tenants/$CHROMA_TENANT/databases/$CHROMA_DATABASE/collections/$COLLECTION_ID/query -H \"x-chroma-token: $CHROMA_API_KEY\" -H \"Content-Type: application/json\" -d '{\"query_embeddings\": [[0.1, 0.2, 0.3]], \"n_results\": 10, \"include\": [\"documents\", \"metadatas\", \"distances\"]}'",
-   "response_fields": [
-    "ids",
-    "documents",
-    "metadatas",
-    "distances"
-   ],
-   "async": null,
-   "source_url": "https://docs.trychroma.com/reference/chroma-api/record/query-collection",
-   "checked_at": "2026-09-24"
-  },
-  "unit_price": {
-   "summary": "Reads: $0.0075 per TiB queried + $0.09 per GiB returned; writes $2.50 per logical GiB; storage $0.33 per GiB-month",
-   "source_url": "https://docs.trychroma.com/cloud/pricing",
-   "checked_at": "2026-09-24"
-  }
- },
  "circleci-api": {
   "mcp_config": {
    "transport": "streamable-http",
@@ -8101,8 +8062,8 @@
  "google-gemini-imagen-image-api": {
   "call": {
    "async": null,
-   "checked_at": "2026-09-25",
-   "example": "curl -s -X POST \"https://generativelanguage.googleapis.com/v1beta/interactions\" -H \"x-goog-api-key: $GEMINI_API_KEY\" -H \"Content-Type: application/json\" -d '{\"model\": \"gemini-3.1-flash-image\", \"input\": [{\"type\": \"text\", \"text\": \"<PROMPT>\"}]}'",
+   "checked_at": "2026-12-16",
+   "example": "curl -s -X POST \"https://generativelanguage.googleapis.com/v1beta/interactions\" -H \"x-goog-api-key: $GEMINI_API_KEY\" -H \"Content-Type: application/json\" -H \"Api-Revision: 2026-05-20\" -d '{\"model\": \"gemini-nano-banana-3\", \"input\": [{\"type\": \"text\", \"text\": \"<PROMPT>\"}]}'",
    "method": "POST",
    "operation": "generate an image from a text prompt",
    "response_fields": [],
@@ -8112,16 +8073,17 @@
  },
  "google-veo-gemini-api-vertex-ai": {
   "call": {
-   "async": "Response returns an operation `name`; poll GET https://generativelanguage.googleapis.com/v1beta/{name} (x-goog-api-key header) until `done` is true, then download response.generateVideoResponse.generatedSamples[0].video.uri with the same header.",
-   "checked_at": "2026-09-25",
-   "example": "curl -s -X POST \"https://generativelanguage.googleapis.com/v1beta/models/veo-3.1-generate-preview:predictLongRunning\" -H \"x-goog-api-key: $GEMINI_API_KEY\" -H \"Content-Type: application/json\" -d '{\"instances\": [{\"prompt\": \"<PROMPT>\"}]}'",
+   "operation": "generate a video from a text prompt",
    "method": "POST",
-   "operation": "start a text-to-video generation job",
+   "url": "https://generativelanguage.googleapis.com/v1beta/interactions",
+   "example": "curl -s -X POST \"https://generativelanguage.googleapis.com/v1beta/interactions\" -H \"x-goog-api-key: $GEMINI_API_KEY\" -H \"Content-Type: application/json\" -d '{\"model\": \"gemini-omni-1.2-flash\", \"input\": \"<PROMPT>\"}'",
    "response_fields": [
-    "name"
+    "steps[].content[].mime_type",
+    "steps[].content[].data (base64 video)"
    ],
-   "source_url": "https://ai.google.dev/gemini-api/docs/veo",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/veo-3.1-generate-preview:predictLongRunning"
+   "async": null,
+   "source_url": "https://ai.google.dev/gemini-api/docs/omni",
+   "checked_at": "2026-12-16"
   }
  },
  "hyper3d-rodin-api": {
