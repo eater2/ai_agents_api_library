@@ -80,6 +80,6 @@ jobs:
           done
           exit 1
 
-      - name: Fail on broken docs links
+      - name: Fail on broken docs links or dead APIs
         if: steps.links.outcome == 'failure'
         run: exit 1

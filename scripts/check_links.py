@@ -8,10 +8,12 @@ Status per URL:
              bot protection and for MCP endpoints that need auth or POST
   broken     404/410, DNS failure, connection refused
   error      5xx or timeout (transient; re-check before acting on it)
-Exit code 1 if any docs URL is broken, so CI flags it.
+Exit code 1 if any docs URL is broken, or if the daily uptime probe (data/uptime.json) has not reached an API
+host or hosted MCP endpoint for DEAD_DAYS days in a row, so CI flags it. Pull requests skip the second check.
 """
 import concurrent.futures as cf
 import json
+import os
 import socket
 import ssl
 import urllib.error
@@ -58,6 +60,21 @@ def probe(url):
         return "error", str(e)[:80]
 
 
+DEAD_DAYS = 7
+# Only failures that mean "gone". Timeouts and 5xx are often bot protection or a passing outage.
+DEAD_API = ("dns", "tls", "connection")
+DEAD_MCP = DEAD_API + (404, 410)
+
+
+def dead_targets(items, uptime):
+    """Targets whose last DEAD_DAYS daily probes all failed: (id, "api" | "mcp", last detail, url)."""
+    for e in items:
+        for kind, rec in (uptime.get(e["id"]) or {}).items():
+            last = [h["detail"] for h in rec["history"][-DEAD_DAYS:]]
+            if len(last) == DEAD_DAYS and all(d in (DEAD_MCP if kind == "mcp" else DEAD_API) for d in last):
+                yield e["id"], kind, last[-1], rec["url"]
+
+
 def urls(e):
     for f in FIELDS:
         u = (e.get("mcp") or {}).get("url") if f == "mcp" else e.get(f)
@@ -87,7 +104,12 @@ def main():
     broken = [(i, f, r.get(f + "_detail")) for i, r in out.items() for f in FIELDS if r.get(f) == "broken"]
     for b in broken:
         print("BROKEN", *b)
-    return 1 if any(f == "docs" for _, f, _ in broken) else 0
+    dead = []
+    if os.environ.get("GITHUB_EVENT_NAME") != "pull_request":
+        dead = list(dead_targets(items, json.loads((ROOT / "data" / "uptime.json").read_text("utf-8"))))
+    for d in dead:
+        print(f"DEAD for {DEAD_DAYS}+ days", *d)
+    return 1 if dead or any(f == "docs" for _, f, _ in broken) else 0
 
 
 if __name__ == "__main__":

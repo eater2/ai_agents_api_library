@@ -1,5 +1,59 @@
 [
   {
+    "id": "agentseo",
+    "name": "AgentSEO",
+    "category": "web-search",
+    "homepage": "https://www.agentseo.dev",
+    "docs": "https://www.agentseo.dev/docs/api-reference",
+    "auth": "api_key",
+    "auth_hint": "x-api-key: <AGENTSEO_API_KEY>; the hosted MCP server also takes Authorization: Bearer <key>",
+    "mcp": {
+      "type": "official",
+      "url": "https://www.agentseo.dev/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://www.agentseo.dev/mcp",
+      "source_url": "https://www.agentseo.dev/integrations",
+      "checked_at": "2026-11-09"
+    },
+    "free_tier": "Trial: 100 one-time live credits, no credit card; paid plans from $9/month",
+    "sdk": [
+      "typescript",
+      "python"
+    ],
+    "openapi": "https://www.agentseo.dev/openapi.yaml",
+    "llms_txt": "https://www.agentseo.dev/llms.txt",
+    "desc_en": "Lets an agent analyze Google search results, research keywords, track rankings, audit content gaps and check AI search visibility via REST or a hosted MCP server.",
+    "desc_pl": "Pozwala agentowi analizować wyniki Google, badać słowa kluczowe, śledzić pozycje, sprawdzać luki w treści i widoczność w wyszukiwarkach AI przez REST lub hostowany serwer MCP.",
+    "notes": "Analysis endpoints may return asynchronous job IDs that must be polled. API usage consumes live credits; the 100-credit trial is one-time.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "trial",
+      "requires_card": false,
+      "quota": "100 live credits one-time",
+      "period": "one_time",
+      "source_url": "https://www.agentseo.dev/pricing",
+      "checked_at": "2026-11-09"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "x-api-key",
+      "format": "x-api-key: <AGENTSEO_API_KEY>",
+      "source_url": "https://www.agentseo.dev/docs/authentication",
+      "checked_at": "2026-11-09"
+    },
+    "base_url": "https://www.agentseo.dev/api/v1",
+    "async_jobs": {
+      "value": true,
+      "how": "Most analysis POST requests return a jobId; poll GET /jobs/{id} for the result.",
+      "source_url": "https://www.agentseo.dev/docs/quickstart"
+    },
+    "operations": [
+      "serp-scraping",
+      "web-search"
+    ]
+  },
+  {
     "id": "brave-search-api",
     "name": "Brave Search API",
     "category": "web-search",
@@ -139,6 +193,37 @@
     "operations": [
       "web-search",
       "web-scraping"
+    ]
+  },
+  {
+    "id": "humanshot-geo-probe",
+    "name": "HumanShot GEO Probe",
+    "category": "web-search",
+    "homepage": "https://humanshot.dev",
+    "docs": "https://humanshot.dev/openapi.json",
+    "auth": "none",
+    "auth_hint": "Public x402 calls require no account or API key, but a valid PAYMENT-SIGNATURE header from a funded Solana wallet is required to run each search.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "paid only: 0.06 USDC per API request via x402 v2 on Solana mainnet; a limited browser demo is available separately",
+    "sdk": [],
+    "openapi": "https://humanshot.dev/openapi.json",
+    "llms_txt": "https://humanshot.dev/llms.txt",
+    "desc_en": "Lets an agent retrieve ChatGPT web search answers and available source URLs from a chosen region in South Korea, Japan, or the United States.",
+    "desc_pl": "Pozwala agentowi pobierać odpowiedzi z wyszukiwania internetowego ChatGPT i dostępne adresy źródeł dla wybranego regionu w Korei Południowej, Japonii lub Stanach Zjednoczonych.",
+    "notes": "Answers come from the ChatGPT website opened in a browser in the chosen region, not from the OpenAI API, so they can differ from it. Send a JSON prompt to POST /v1/chat, with KR (Seoul), JP (Tokyo), or US (Oregon) as the optional region. An unsigned request returns HTTP 402 with PAYMENT-REQUIRED and does not run a search. Retry the same body only with the payment signature produced by a compatible x402 client.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "none",
+      "source_url": "https://humanshot.dev/.well-known/x402.json",
+      "checked_at": "2026-12-01"
+    },
+    "base_url": "https://humanshot.dev",
+    "operations": [
+      "answer-engine",
+      "serp-scraping"
     ]
   },
   {
@@ -1818,6 +1903,43 @@
     "operations": [
       "browser-automation",
       "web-scraping"
+    ]
+  },
+  {
+    "id": "cloudbrowser",
+    "name": "Cloudbrowser",
+    "category": "browser-automation",
+    "homepage": "https://cloudbrowser.tv/",
+    "docs": "https://cloudbrowser.tv/docs/api",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <workspace_api_key> (workspace key from the Cloudbrowser Console)",
+    "mcp": {
+      "type": "official",
+      "url": "https://cloudbrowser.tv/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://cloudbrowser.tv/mcp",
+      "covers_full_api": false,
+      "source_url": "https://cloudbrowser.tv/docs/mcp",
+      "checked_at": "2026-12-16"
+    },
+    "free_tier": "free tier: 1 browser-hour per UTC calendar month and 1 running browser after email verification",
+    "sdk": [],
+    "openapi": "https://cloudbrowser.tv/openapi.json",
+    "llms_txt": "https://cloudbrowser.tv/llms.txt",
+    "desc_en": "Lets an agent create, pause, resume or fork persistent Chrome browsers through a REST API and drive them over CDP or a hosted MCP server with Playwright tools.",
+    "desc_pl": "Pozwala agentowi tworzyć, wstrzymywać, wznawiać i kopiować przeglądarki Chrome z trwałym profilem przez REST API oraz sterować nimi przez CDP lub hostowany serwer MCP z narzędziami Playwright.",
+    "notes": "Public self-serve signup requires email verification. The REST API manages the browser lifecycle and issues a separate CDP link for page interaction. Fork requires a paused source. Resume restarts Chrome with the saved profile.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "free_tier",
+      "quota": "1 browser-hour per UTC calendar month, one running browser",
+      "period": "month",
+      "source_url": "https://cloudbrowser.tv/docs/billing",
+      "checked_at": "2026-11-24"
+    },
+    "base_url": "https://cloudbrowser.tv/api/v1",
+    "operations": [
+      "browser-automation"
     ]
   },
   {
@@ -4574,6 +4696,51 @@
     ]
   },
   {
+    "id": "vidmoat-api",
+    "name": "Vidmoat API",
+    "category": "video-generation",
+    "homepage": "https://www.vidmoat.com",
+    "docs": "https://developer.vidmoat.com/developer/docs/build",
+    "auth": "api_key+oauth2",
+    "auth_hint": "MCP: OAuth sign-in on any plan. REST: Authorization: Bearer <VIDMOAT_API_KEY> (key prefix vmk_)",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.vidmoat.com/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.vidmoat.com/api/mcp",
+      "covers_full_api": false,
+      "source_url": "https://developer.vidmoat.com/developer/docs/mcp",
+      "checked_at": "2026-12-16"
+    },
+    "free_tier": "free Hobby plan can connect to the MCP server by OAuth; personal or live API keys need the Studio plan ($49/month)",
+    "sdk": [],
+    "openapi": "https://api.vidmoat.com/openapi.json",
+    "llms_txt": null,
+    "desc_en": "Lets an agent import footage, edit a multi-track timeline, transcribe, generate speech and render MP4s on a hosted AI video editor via REST or a remote MCP server.",
+    "desc_pl": "Pozwala agentowi importować materiał, edytować wielościeżkową oś czasu, transkrybować, generować mowę i renderować pliki MP4 w hostowanym edytorze wideo AI przez REST lub zdalny serwer MCP.",
+    "notes": "Test keys are free on every plan. Live REST keys need the Studio plan, an accepted developer agreement and an app approved in review; the MCP server does not need that review. MCP limit: 60 requests a minute per account.",
+    "verified": "2026-12-16",
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <VIDMOAT_API_KEY>",
+      "source_url": "https://api.vidmoat.com/openapi.json",
+      "checked_at": "2026-12-10"
+    },
+    "base_url": "https://api.vidmoat.com/v1",
+    "operations": [
+      "video-editing"
+    ],
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": null,
+      "quota": "Hobby plan: MCP over OAuth with the plan's monthly AI credits",
+      "period": "month",
+      "source_url": "https://www.vidmoat.com/pricing",
+      "checked_at": "2026-12-16"
+    }
+  },
+  {
     "id": "amazon-polly-amazon-transcribe-aws",
     "name": "Amazon Polly / Amazon Transcribe (AWS)",
     "category": "audio-speech",
@@ -6963,6 +7130,44 @@
     ]
   },
   {
+    "id": "kite",
+    "name": "Kite (kite.new)",
+    "category": "design-ui",
+    "homepage": "https://kite.new",
+    "docs": "https://kite.new/docs/mcp",
+    "auth": "api_key+oauth2",
+    "auth_hint": "OAuth 2.1 with PKCE and dynamic client registration, or Authorization: Bearer <api key> created by the user in Kite Settings",
+    "mcp": {
+      "type": "official",
+      "url": "https://kite.new/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://kite.new/api/mcp",
+      "repo": "https://github.com/kitedotnew/kite-agent-plugins",
+      "source_url": "https://kite.new/llms.txt",
+      "checked_at": "2026-12-16"
+    },
+    "free_tier": "free plan: 3 files, 100 agent actions a week, unlimited editors and viewers, no card",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://kite.new/llms.txt",
+    "desc_en": "Lets an agent create and edit real, editable design layers (frames, text, components, auto layout) in a shared Kite file, read comments, and export any frame as HTML.",
+    "desc_pl": "Pozwala agentowi tworzyć i edytować edytowalne warstwy projektu (ramki, tekst, komponenty, auto layout) we wspólnym pliku Kite, czytać komentarze i eksportować dowolną ramkę jako HTML.",
+    "notes": "Remote Streamable HTTP endpoint. Requires a Kite account; the OAuth sign-in or API key is a one-time human step. Desktop app also exposes a local stdio command.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "100 agent actions per week, 3 files",
+      "period": "week",
+      "source_url": "https://kite.new/docs/mcp",
+      "checked_at": "2026-12-16"
+    },
+    "operations": [
+      "ui-generation",
+      "design-file-access"
+    ]
+  },
+  {
     "id": "penpot-api",
     "name": "Penpot API",
     "category": "design-ui",
@@ -8457,16 +8662,11 @@
       "tools": [
         "execute",
         "storage_buy",
-        "storage_read",
-        "storage_list",
         "attest_create",
         "create_inbox",
-        "read_inbox",
         "dns_rent",
         "watch_register",
-        "x402_verify",
         "pay_send",
-        "search_listings",
         "rpc_call",
         "check_counterparty",
         "flights_lookup",
@@ -8474,7 +8674,7 @@
       ],
       "covers_full_api": true,
       "source_url": "https://agent-exec.448c.org/mcp",
-      "checked_at": "2026-11-16"
+      "checked_at": "2026-12-16"
     },
     "free_tier": "free: one real sandboxed /execute/free run per wallet per day, plus the directory, discovery files and offline x402 verification are free; further sandboxed code execution, storage and other utilities are pay-per-call via x402",
     "sdk": [],
@@ -8482,8 +8682,8 @@
     "llms_txt": "https://agent-exec.448c.org/llms.txt",
     "desc_en": "Lets an agent run sandboxed Python or Node code, store objects, watch URLs, get signed attestations, and rent disposable email/DNS, paying per call in USDC over x402 with no account or API key.",
     "desc_pl": "Umożliwia agentowi uruchamianie kodu Python/Node w sandboxie, przechowywanie danych, monitorowanie URL-i, uzyskiwanie podpisanych atestacji oraz wynajem jednorazowego e-maila/DNS, płacąc za każde wywołanie w USDC przez x402, bez konta i klucza API.",
-    "notes": "Paid calls need a wallet holding USDC on Base or Solana (the one human setup step). The MCP server exposes 51 tools, including pay_send and relay_usdc that move funds: confirm with the user before calling them.",
-    "verified": "2026-11-03"
+    "notes": "Paid calls need a wallet holding USDC on Base or Solana (the one human setup step). Some MCP tools, including pay_send and relay_usdc, move funds: confirm with the user before calling them.",
+    "verified": "2026-12-16"
   },
   {
     "id": "cloudflare-sandbox-sdk",
@@ -8802,6 +9002,63 @@
       "sandbox-vm",
       "code-execution"
     ]
+  },
+  {
+    "id": "onlinecompiler",
+    "name": "OnlineCompiler.io",
+    "category": "code-execution-sandbox",
+    "homepage": "https://onlinecompiler.io",
+    "docs": "https://onlinecompiler.io/docs",
+    "auth": "api_key",
+    "auth_hint": "Authorization: <API_KEY> header (a Bearer prefix also works); the MCP server also accepts OAuth sign-in",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.onlinecompiler.io/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.onlinecompiler.io/mcp",
+      "repo": "https://github.com/onlinecompiler-io/onlinecompiler-mcp",
+      "tools": [
+        "list_compilers",
+        "run_code",
+        "run_tests",
+        "judge_problem"
+      ],
+      "covers_full_api": false,
+      "source_url": "https://onlinecompiler.io/mcp-code-execution",
+      "checked_at": "2026-11-21"
+    },
+    "free_tier": "free: Free plan with 100,000 runs/month, no card required",
+    "sdk": [
+      "python",
+      "typescript"
+    ],
+    "openapi": "https://api.onlinecompiler.io/openapi.json",
+    "llms_txt": "https://onlinecompiler.io/llms.txt",
+    "desc_en": "Lets an agent run code in 46 languages via REST or MCP, each run in a fresh gVisor sandbox with no network, and judge a program against test cases with a verdict per test and a score.",
+    "desc_pl": "Pozwala agentowi uruchamiać kod w 46 językach przez REST lub MCP, każde uruchomienie w nowym sandboksie gVisor bez dostępu do sieci, i sprawdzać program na przypadkach testowych z werdyktem dla każdego testu i wynikiem punktowym.",
+    "notes": "Each run is a fresh sandbox with no network and no package installs at run time, capped at 30 seconds; nothing persists between runs. Also accepts Judge0 CE and Piston v2 request formats at /api/judge0 and /api/v2/piston.",
+    "verified": "2026-12-16",
+    "base_url": "https://api.onlinecompiler.io",
+    "operations": [
+      "code-execution"
+    ],
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "100,000 runs/month",
+      "period": "month",
+      "source_url": "https://onlinecompiler.io/pricing",
+      "checked_at": "2026-11-21"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "Authorization",
+      "scheme": null,
+      "format": "Authorization: <API_KEY>",
+      "source_url": "https://onlinecompiler.io/docs",
+      "checked_at": "2026-11-21"
+    }
   },
   {
     "id": "piston",
@@ -9865,6 +10122,72 @@
     ]
   },
   {
+    "id": "deed-page",
+    "name": "deed.page",
+    "category": "cloud-hosting",
+    "homepage": "https://deed.page",
+    "docs": "https://deed.page/docs",
+    "auth": "none",
+    "auth_hint": "no key to publish; the first publish returns an owner token, sent as Authorization: Bearer <token> to update, delete or add a domain to that site",
+    "mcp": {
+      "type": "official",
+      "url": "https://deed.page/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://deed.page/mcp",
+      "tools": [
+        "publish_site",
+        "update_site",
+        "plan_upload",
+        "finalize_upload",
+        "list_sites",
+        "get_site",
+        "delete_site",
+        "list_versions",
+        "restore_version",
+        "get_manifest",
+        "add_domain",
+        "domain_status"
+      ],
+      "covers_full_api": null,
+      "source_url": "https://deed.page/docs",
+      "checked_at": "2026-12-16"
+    },
+    "free_tier": "free, no key: 25 sites, 25 MB per site, 60 publishes/hour, 1 custom domain, no card; Hobby $3/mo, Pro $15/mo",
+    "sdk": [],
+    "openapi": "https://deed.page/openapi.json",
+    "llms_txt": "https://deed.page/llms.txt",
+    "desc_en": "Lets an agent publish HTML files or a whole static site to a permanent public HTTPS URL at a slug it picks with one PUT or POST, then update, roll back, delete or attach a custom domain.",
+    "desc_pl": "Pozwala agentowi opublikować pliki HTML lub całą statyczną stronę pod stałym publicznym adresem HTTPS (z wybranym przez siebie slugiem) jednym żądaniem PUT lub POST, a potem ją aktualizować, przywracać wersje, usuwać lub podpiąć własną domenę.",
+    "notes": "The owner token is shown once; without a recovery email a lost token cannot be restored. A single request body is capped at 4 MB; larger sites use the manifest upload (plan_upload, then finalize_upload). Free sites show a small badge.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "no_key",
+      "requires_card": false,
+      "quota": "25 sites, 25 MB per site, 60 publishes per hour",
+      "period": null,
+      "source_url": "https://deed.page/docs",
+      "checked_at": "2026-11-20"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "in": "header",
+      "name": "Authorization",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer deed_tok_<token> (only for updates; first publish needs none)",
+      "source_url": "https://deed.page/docs",
+      "checked_at": "2026-11-20"
+    },
+    "base_url": "https://deed.page/v1",
+    "operations": [
+      "static-site-hosting"
+    ],
+    "rate_limits": {
+      "summary": "Free: 60 publishes per hour; 1,200 publishes or upload sessions per IP per hour; 4 MB per request body",
+      "source_url": "https://deed.page/docs",
+      "checked_at": "2026-11-20"
+    }
+  },
+  {
     "id": "easypanel",
     "name": "Easypanel",
     "category": "cloud-hosting",
@@ -10231,6 +10554,62 @@
       "sql-database",
       "key-value-store",
       "static-site-hosting"
+    ]
+  },
+  {
+    "id": "rixl-api",
+    "name": "Rixl API",
+    "category": "cloud-hosting",
+    "homepage": "https://rixl.com",
+    "docs": "https://developers.rixl.com",
+    "auth": "api_key",
+    "auth_hint": "X-API-Key: <api_key> (or Authorization: Bearer <jwt>)",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.rixl.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.rixl.com/mcp",
+      "source_url": "https://developers.rixl.com/mcp.md",
+      "checked_at": "2026-12-16",
+      "tools": [
+        "search_endpoints",
+        "call"
+      ]
+    },
+    "free_tier": "free tier ($0/month) for hobby projects; current limits are on the pricing page",
+    "sdk": [
+      "typescript",
+      "javascript"
+    ],
+    "openapi": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
+    "llms_txt": "https://developers.rixl.com/llms.txt",
+    "desc_en": "Lets an agent upload, transcode (HLS/DASH), optimize and deliver video and images, and read playback analytics, via REST or a hosted MCP server.",
+    "desc_pl": "Pozwala agentowi wgrywać, transkodować (HLS/DASH), optymalizować i dostarczać wideo oraz obrazy, a także odczytywać statystyki odtwarzania, przez REST lub hostowany serwer MCP.",
+    "notes": "Hosted Streamable HTTP MCP endpoint at https://api.rixl.com/mcp using X-API-Key header.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": null,
+      "source_url": "https://rixl.com/pricing",
+      "checked_at": "2026-12-16"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "X-API-Key",
+      "format": "X-API-Key: <API_KEY>",
+      "source_url": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
+      "checked_at": "2026-12-10"
+    },
+    "base_url": "https://api.rixl.com",
+    "rate_limits": {
+      "summary": "MCP server: 120 requests per minute",
+      "source_url": "https://developers.rixl.com/mcp.md",
+      "checked_at": "2026-12-16"
+    },
+    "operations": [
+      "video-hosting",
+      "image-editing"
     ]
   },
   {
@@ -15076,6 +15455,42 @@
     ]
   },
   {
+    "id": "lead-scorer-mcp",
+    "name": "Lead Scorer MCP",
+    "category": "crm-support-marketing",
+    "homepage": "https://lead-scorer.com/mcp-server",
+    "docs": "https://lead-scorer.com/docs/mcp",
+    "auth": "oauth2",
+    "auth_hint": "The MCP client opens the OAuth sign-in for the Lead Scorer workspace.",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.lead-scorer.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.lead-scorer.com/mcp",
+      "source_url": "https://lead-scorer.com/docs/mcp",
+      "checked_at": "2026-12-13"
+    },
+    "free_tier": "free CRM plan with MCP access, no card; AI-powered tools consume credits; Pro is EUR 99/month",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://lead-scorer.com/llms.txt",
+    "desc_en": "Lets an agent find and score sales prospects, enrich contacts, draft outreach for approval and track deals in a shared B2B CRM through a hosted MCP server.",
+    "desc_pl": "Pozwala agentowi wyszukiwać i oceniać potencjalnych klientów, uzupełniać dane kontaktów, przygotowywać wiadomości do zatwierdzenia i śledzić szanse sprzedaży we wspólnym CRM przez hostowany serwer MCP.",
+    "notes": "The MCP uses Streamable HTTP. Scheduling approved content requires the appropriate workspace permissions. Companion plugin: https://lead-scorer.com/plugin",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "CRM and MCP access; AI tools consume credits",
+      "period": null,
+      "source_url": "https://lead-scorer.com/mcp-server",
+      "checked_at": "2026-12-16"
+    },
+    "operations": [
+      "crm"
+    ]
+  },
+  {
     "id": "mailchimp-marketing-api",
     "name": "Mailchimp Marketing API",
     "category": "crm-support-marketing",
@@ -15487,6 +15902,60 @@
     ]
   },
   {
+    "id": "lurkapi",
+    "name": "LurkAPI",
+    "category": "social-media",
+    "homepage": "https://lurkapi.com",
+    "docs": "https://lurkapi.com/docs",
+    "auth": "api_key",
+    "auth_hint": "x-api-key: <LURKAPI_API_KEY> header (or Authorization: Bearer <key>); the key comes from the dashboard after a Google or emailed-code sign-in. The MCP server signs in with OAuth instead.",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.lurkapi.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.lurkapi.com/mcp",
+      "covers_full_api": true,
+      "source_url": "https://lurkapi.com/docs#claude",
+      "checked_at": "2026-12-16"
+    },
+    "free_tier": "free: 100 credits at signup, no card; afterwards the balance is topped back up to 20 credits each day; most calls cost 1 credit; paid packs are one-time and never expire",
+    "sdk": [],
+    "openapi": "https://lurkapi.com/openapi.json",
+    "llms_txt": "https://lurkapi.com/llms.txt",
+    "desc_en": "Lets an agent read public social media data as JSON: profiles, posts, comments, video transcripts and search results from TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Facebook, Threads, Bluesky and more (16 platforms), plus ads from Meta's, Google's, LinkedIn's and TikTok's ad libraries.",
+    "desc_pl": "Pozwala agentowi pobierać publiczne dane z mediów społecznościowych jako JSON: profile, posty, komentarze, transkrypcje wideo i wyniki wyszukiwania z TikToka, Instagrama, YouTube, Reddita, X, LinkedIna, Facebooka, Threads, Bluesky i innych (16 platform), a także reklamy z bibliotek reklam Meta, Google, LinkedIn i TikTok.",
+    "notes": "Public data only: no private profiles, no posting. A call that reached the platform is charged even when it answers 404 not_found; invalid parameters, 401/402/429 and 5xx errors are free. TikTok's ad library search covers ads shown in the EU, the UK, Switzerland and Turkey. The optional max_credits parameter caps what one call can cost.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "100 credits at signup, then back up to 20 credits every day (most calls cost 1 credit)",
+      "period": "day",
+      "source_url": "https://lurkapi.com/pricing",
+      "checked_at": "2026-12-16"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "x-api-key",
+      "format": "x-api-key: lk_live_<KEY>",
+      "source_url": "https://lurkapi.com/docs",
+      "checked_at": "2026-11-05"
+    },
+    "base_url": "https://api.lurkapi.com",
+    "operations": [
+      "social-data",
+      "web-scraping",
+      "places-search",
+      "news-search"
+    ],
+    "rate_limits": {
+      "summary": "50 requests per 10 seconds per account (100 for high-volume accounts on request); over it, 429 rate_limited with retry-after",
+      "source_url": "https://lurkapi.com/docs#rate-limits",
+      "checked_at": "2026-11-05"
+    }
+  },
+  {
     "id": "mastodon-api",
     "name": "Mastodon API",
     "category": "social-media",
@@ -15694,6 +16163,53 @@
       "source_url": "https://redditinc.com/policies/data-api-terms",
       "checked_at": "2026-09-25"
     }
+  },
+  {
+    "id": "revenue-scout",
+    "name": "Revenue Scout",
+    "category": "social-media",
+    "homepage": "https://revenuescout.ai/",
+    "docs": "https://revenuescout.ai/product/agents",
+    "auth": "api_key",
+    "auth_hint": "Scoped API key created in Revenue Scout under Settings → API & MCP, sent as Authorization: Bearer <REVENUE_SCOUT_API_KEY>.",
+    "mcp": {
+      "type": "official",
+      "url": "https://revenuescout.ai/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://revenuescout.ai/api/mcp",
+      "tools": [
+        "rs_read_capabilities",
+        "rs_read_prospects"
+      ],
+      "source_url": "https://revenuescout.ai/product/agents",
+      "checked_at": "2026-12-03"
+    },
+    "free_tier": "trial: 2,000 one-time welcome credits per verified customer, no payment card; no recurring free credit refill",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Read vetted social media leads, original posts, and prepared replies for the brands your Revenue Scout key can access.",
+    "desc_pl": "Odczytuje zweryfikowane szanse sprzedażowe z mediów społecznościowych, oryginalne posty i szkice odpowiedzi dla marek dostępnych przy użyciu klucza Revenue Scout.",
+    "notes": "Reading saved leads does not start a search. New searches use credits and require separate authorization. Publish social replies from your own account after review.",
+    "verified": "2026-12-16",
+    "free_plan": {
+      "kind": "trial",
+      "requires_card": false,
+      "quota": "2,000 welcome credits per verified customer",
+      "period": "one_time",
+      "source_url": "https://revenuescout.ai/pricing",
+      "checked_at": "2026-12-03"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer $REVENUE_SCOUT_API_KEY",
+      "source_url": "https://revenuescout.ai/product/agents",
+      "checked_at": "2026-12-03"
+    },
+    "operations": [
+      "social-data"
+    ]
   },
   {
     "id": "tiktok-api",
@@ -20210,513 +20726,5 @@
       "how": "Batch API: create batch, add requests, poll batch status until num_pending is 0",
       "source_url": "https://docs.x.ai/developers/advanced-api-usage/batch-api"
     }
-  },
-  {
-    "id": "lurkapi",
-    "name": "LurkAPI",
-    "category": "social-media",
-    "homepage": "https://lurkapi.com",
-    "docs": "https://lurkapi.com/docs",
-    "auth": "api_key",
-    "auth_hint": "x-api-key: <LURKAPI_API_KEY> header (or Authorization: Bearer <key>); the key comes from the dashboard after a Google or emailed-code sign-in. The MCP server signs in with OAuth instead.",
-    "mcp": {
-      "type": "official",
-      "url": "https://api.lurkapi.com/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://api.lurkapi.com/mcp",
-      "tools": [
-        "facebook_search_ads",
-        "google_company_ads",
-        "tiktok_profile_videos",
-        "youtube_transcript",
-        "reddit_search",
-        "web_scrape"
-      ],
-      "covers_full_api": true,
-      "source_url": "https://lurkapi.com/docs#claude",
-      "checked_at": "2026-11-05"
-    },
-    "free_tier": "free: 100 credits at signup, no card; once a day a balance under 25 is topped back up to 25; most calls cost 1 credit; packs from $9 for 10,000 credits, which never expire",
-    "sdk": [],
-    "openapi": "https://lurkapi.com/openapi.json",
-    "llms_txt": "https://lurkapi.com/llms.txt",
-    "desc_en": "Lets an agent read public social media data as JSON: profiles, posts, comments, video transcripts and search results from TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Facebook, Threads, Bluesky and more (16 platforms), plus ads from Meta's, Google's, LinkedIn's and TikTok's ad libraries.",
-    "desc_pl": "Pozwala agentowi pobierać publiczne dane z mediów społecznościowych jako JSON: profile, posty, komentarze, transkrypcje wideo i wyniki wyszukiwania z TikToka, Instagrama, YouTube, Reddita, X, LinkedIna, Facebooka, Threads, Bluesky i innych (16 platform), a także reklamy z bibliotek reklam Meta, Google, LinkedIn i TikTok.",
-    "notes": "Public data only: no private profiles, no posting. A call that reached the platform is charged even when it answers 404 not_found; invalid parameters, 401/402/429 and 5xx errors are free. TikTok's ad library search covers ads shown in the EU, the UK, Switzerland and Turkey. The optional max_credits parameter caps what one call can cost.",
-    "verified": "2026-11-05",
-    "free_plan": {
-      "kind": "free_tier",
-      "requires_card": false,
-      "quota": "100 credits at signup, then a balance under 25 is topped back up to 25 each day (most calls cost 1 credit)",
-      "period": "day",
-      "source_url": "https://lurkapi.com/pricing",
-      "checked_at": "2026-11-05"
-    },
-    "auth_scheme": {
-      "type": "apiKey",
-      "in": "header",
-      "name": "x-api-key",
-      "format": "x-api-key: lk_live_<KEY>",
-      "source_url": "https://lurkapi.com/docs",
-      "checked_at": "2026-11-05"
-    },
-    "base_url": "https://api.lurkapi.com",
-    "operations": [
-      "social-data",
-      "web-scraping",
-      "places-search",
-      "news-search"
-    ],
-    "rate_limits": {
-      "summary": "50 requests per 10 seconds per account (100 for high-volume accounts on request); over it, 429 rate_limited with retry-after",
-      "source_url": "https://lurkapi.com/docs#rate-limits",
-      "checked_at": "2026-11-05"
-    }
-  },
-  {
-    "id": "agentseo",
-    "name": "AgentSEO",
-    "category": "web-search",
-    "homepage": "https://www.agentseo.dev",
-    "docs": "https://www.agentseo.dev/docs/api-reference",
-    "auth": "api_key",
-    "auth_hint": "x-api-key: <AGENTSEO_API_KEY>",
-    "mcp": {
-      "type": "official",
-      "url": "https://www.agentseo.dev/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://www.agentseo.dev/mcp",
-      "source_url": "https://www.agentseo.dev/integrations",
-      "checked_at": "2026-11-09"
-    },
-    "free_tier": "Trial: 100 live credits one-time, no credit card required; paid plans from $9/month.",
-    "sdk": [
-      "typescript",
-      "python"
-    ],
-    "openapi": "https://www.agentseo.dev/openapi.yaml",
-    "llms_txt": "https://www.agentseo.dev/llms.txt",
-    "desc_en": "AgentSEO gives AI agents and developers a REST API and hosted MCP server for SEO and answer-engine optimization (AEO): Google SERP analysis, keyword research, rank tracking, content-gap audits, local visibility and AI search visibility monitoring.",
-    "desc_pl": "AgentSEO udostępnia agentom AI i programistom REST API oraz hostowany serwer MCP do SEO i optymalizacji pod silniki odpowiedzi (AEO): analizy Google SERP, badania słów kluczowych, śledzenia pozycji, audytów luk w treści oraz monitorowania widoczności lokalnej i w wyszukiwarkach AI.",
-    "notes": "Analysis endpoints may return asynchronous job IDs that must be polled. API usage consumes live credits; the 100-credit trial is one-time.",
-    "verified": "2026-11-09",
-    "free_plan": {
-      "kind": "trial",
-      "requires_card": false,
-      "quota": "100 live credits one-time",
-      "period": "one_time",
-      "source_url": "https://www.agentseo.dev/pricing",
-      "checked_at": "2026-11-09"
-    },
-    "auth_scheme": {
-      "type": "apiKey",
-      "in": "header",
-      "name": "x-api-key",
-      "format": "x-api-key: <AGENTSEO_API_KEY>",
-      "source_url": "https://www.agentseo.dev/docs/authentication",
-      "checked_at": "2026-11-09"
-    },
-    "base_url": "https://www.agentseo.dev/api/v1",
-    "async_jobs": {
-      "value": true,
-      "how": "Most analysis POST requests return a jobId; poll GET /jobs/{id} for the result.",
-      "source_url": "https://www.agentseo.dev/docs/quickstart"
-    },
-    "operations": [
-      "web-search",
-      "serp-scraping",
-      "analytics-query"
-    ]
-  },
-  {
-    "id": "deed-page",
-    "name": "deed.page",
-    "category": "cloud-hosting",
-    "homepage": "https://deed.page",
-    "docs": "https://deed.page/docs",
-    "auth": "none",
-    "auth_hint": "no key to publish; the first publish returns an owner token, sent as Authorization: Bearer <token> to update, delete or add a domain to that site",
-    "mcp": {
-      "type": "official",
-      "url": "https://deed.page/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://deed.page/mcp",
-      "tools": [
-        "publish_site",
-        "update_site",
-        "plan_upload",
-        "finalize_upload",
-        "list_sites",
-        "get_site",
-        "delete_site",
-        "list_versions",
-        "restore_version",
-        "get_manifest",
-        "add_domain",
-        "domain_status",
-        "list_domains",
-        "remove_domain",
-        "whoami",
-        "agent_seats",
-        "claim_share_credit",
-        "create_webhook",
-        "delete_webhook",
-        "form_submissions",
-        "get_upgrade_link",
-        "list_webhooks",
-        "revoke_token",
-        "rotate_token",
-        "search_domains",
-        "set_badge",
-        "set_listing",
-        "set_site_access",
-        "site_analytics",
-        "site_visits",
-        "submit_feedback"
-      ],
-      "covers_full_api": null,
-      "source_url": "https://deed.page/docs",
-      "checked_at": "2026-11-20"
-    },
-    "free_tier": "free, no key: 25 sites, 25 MB per site, 60 publishes/hour, 1 custom domain, no card; Hobby $3/mo, Pro $15/mo",
-    "sdk": [],
-    "openapi": "https://deed.page/openapi.json",
-    "llms_txt": "https://deed.page/llms.txt",
-    "desc_en": "Lets an agent publish HTML files or a whole static site to a permanent public HTTPS URL at a slug it picks with one PUT or POST, then update, roll back, delete or attach a custom domain.",
-    "desc_pl": "Pozwala agentowi opublikować pliki HTML lub całą statyczną stronę pod stałym publicznym adresem HTTPS (z wybranym przez siebie slugiem) jednym żądaniem PUT lub POST, a potem ją aktualizować, przywracać wersje, usuwać lub podpiąć własną domenę.",
-    "notes": "The owner token is shown once; without a recovery email a lost token cannot be restored. A single request body is capped at 4 MB; larger sites use the manifest upload (plan_upload, then finalize_upload). Free sites show a small badge.",
-    "verified": "2026-11-20",
-    "free_plan": {
-      "kind": "no_key",
-      "requires_card": false,
-      "quota": "25 sites, 25 MB per site, 60 publishes per hour",
-      "period": null,
-      "source_url": "https://deed.page/docs",
-      "checked_at": "2026-11-20"
-    },
-    "auth_scheme": {
-      "type": "http",
-      "in": "header",
-      "name": "Authorization",
-      "scheme": "bearer",
-      "format": "Authorization: Bearer deed_tok_<token> (only for updates; first publish needs none)",
-      "source_url": "https://deed.page/docs",
-      "checked_at": "2026-11-20"
-    },
-    "base_url": "https://deed.page/v1",
-    "operations": [
-      "static-site-hosting"
-    ],
-    "rate_limits": {
-      "summary": "Free: 60 publishes per hour; 1,200 publishes or upload sessions per IP per hour; 4 MB per request body",
-      "source_url": "https://deed.page/docs",
-      "checked_at": "2026-11-20"
-    }
-  },
-  {
-    "id": "onlinecompiler",
-    "name": "OnlineCompiler.io",
-    "category": "code-execution-sandbox",
-    "homepage": "https://onlinecompiler.io",
-    "docs": "https://onlinecompiler.io/docs",
-    "auth": "api_key",
-    "auth_hint": "Authorization: <API_KEY> header (a Bearer prefix also works); the MCP server also accepts OAuth sign-in",
-    "mcp": {
-      "type": "official",
-      "url": "https://api.onlinecompiler.io/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://api.onlinecompiler.io/mcp",
-      "repo": "https://github.com/onlinecompiler-io/onlinecompiler-mcp",
-      "tools": [
-        "list_compilers",
-        "run_code",
-        "run_tests",
-        "judge_problem"
-      ],
-      "covers_full_api": false,
-      "source_url": "https://onlinecompiler.io/mcp-code-execution",
-      "checked_at": "2026-11-21"
-    },
-    "free_tier": "free: Free plan with 100,000 runs/month, no card required",
-    "sdk": [
-      "python",
-      "typescript"
-    ],
-    "openapi": "https://api.onlinecompiler.io/openapi.json",
-    "llms_txt": "https://onlinecompiler.io/llms.txt",
-    "desc_en": "Lets an agent run code in 46 languages via REST or MCP, each run in a fresh gVisor sandbox with no network, and judge a program against test cases with a verdict per test and a score.",
-    "desc_pl": "Pozwala agentowi uruchamiać kod w 46 językach przez REST lub MCP, każde uruchomienie w nowym sandboksie gVisor bez dostępu do sieci, i sprawdzać program na przypadkach testowych z werdyktem dla każdego testu i wynikiem punktowym.",
-    "notes": "Each run is a fresh sandbox with no network and no package installs at run time, capped at 30 seconds; nothing persists between runs. Also accepts Judge0 CE and Piston v2 request formats at /api/judge0 and /api/v2/piston.",
-    "verified": "2026-11-21",
-    "base_url": "https://api.onlinecompiler.io",
-    "operations": [
-      "code-execution"
-    ],
-    "free_plan": {
-      "kind": "free_tier",
-      "requires_card": false,
-      "quota": "100,000 runs/month",
-      "period": "month",
-      "source_url": "https://onlinecompiler.io/pricing",
-      "checked_at": "2026-11-21"
-    },
-    "auth_scheme": {
-      "type": "apiKey",
-      "in": "header",
-      "name": "Authorization",
-      "scheme": null,
-      "format": "Authorization: <API_KEY>",
-      "source_url": "https://onlinecompiler.io/docs",
-      "checked_at": "2026-11-21"
-    }
-  },
-  {
-    "id": "cloudbrowser",
-    "name": "Cloudbrowser",
-    "category": "browser-automation",
-    "homepage": "https://cloudbrowser.tv/",
-    "docs": "https://cloudbrowser.tv/docs/api",
-    "auth": "api_key",
-    "auth_hint": "Authorization: Bearer <workspace_api_key> (workspace key from the Cloudbrowser Console)",
-    "mcp": {
-      "type": "none",
-      "url": null
-    },
-    "free_tier": "free tier: 1 browser-hour per UTC calendar month and 1 running browser after email verification",
-    "sdk": [],
-    "openapi": "https://cloudbrowser.tv/openapi.json",
-    "llms_txt": "https://cloudbrowser.tv/llms.txt",
-    "desc_en": "Provision, pause, resume, or fork persistent Chrome browsers through the REST API and connect an agent to Chrome over CDP.",
-    "desc_pl": "Tworzenie, wstrzymywanie, wznawianie i kopiowanie przeglądarek Chrome z trwałymi profilami przez REST API oraz podłączanie agenta do Chrome przez CDP.",
-    "notes": "Public self-serve signup requires email verification. The REST API manages the browser lifecycle and issues a separate CDP link for page interaction. Fork requires a paused source. Resume restarts Chrome with the saved profile.",
-    "verified": "2026-11-24",
-    "free_plan": {
-      "kind": "free_tier",
-      "quota": "1 browser-hour per UTC calendar month, one running browser",
-      "period": "month",
-      "source_url": "https://cloudbrowser.tv/docs/billing",
-      "checked_at": "2026-11-24"
-    },
-    "base_url": "https://cloudbrowser.tv/api/v1",
-    "operations": [
-      "browser-automation"
-    ]
-  },
-  {
-    "id": "kite",
-    "name": "Kite (kite.new)",
-    "category": "design-ui",
-    "homepage": "https://kite.new",
-    "docs": "https://kite.new/docs/mcp",
-    "auth": "api_key+oauth2",
-    "auth_hint": "OAuth 2.1 with PKCE and dynamic client registration, or Authorization: Bearer <api key> created by the user in Kite Settings",
-    "mcp": {
-      "type": "official",
-      "url": "https://kite.new/api/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://kite.new/api/mcp",
-      "repo": "https://github.com/kitedotnew/kite-agent-plugins",
-      "source_url": "https://kite.new/llms.txt",
-      "checked_at": "2026-11-25"
-    },
-    "free_tier": "free plan: unlimited editors and viewers, 3 files, a daily cap on agent actions; no card required",
-    "sdk": [],
-    "openapi": null,
-    "llms_txt": "https://kite.new/llms.txt",
-    "desc_en": "Lets an agent create and edit real, editable design layers (frames, text, components, auto layout) in a shared Kite file, read comments, and export any frame as HTML.",
-    "desc_pl": "Pozwala agentowi tworzyć i edytować edytowalne warstwy projektu (ramki, tekst, komponenty, auto layout) we wspólnym pliku Kite, czytać komentarze i eksportować dowolną ramkę jako HTML.",
-    "notes": "Remote Streamable HTTP endpoint. Requires a Kite account; the OAuth sign-in or API key is a one-time human step. Desktop app also exposes a local stdio command.",
-    "verified": "2026-11-25"
-  },
-  {
-    "id": "humanshot-geo-probe",
-    "name": "HumanShot GEO Probe",
-    "category": "web-search",
-    "homepage": "https://humanshot.dev",
-    "docs": "https://humanshot.dev/openapi.json",
-    "auth": "none",
-    "auth_hint": "Public x402 calls require no account or API key, but a valid PAYMENT-SIGNATURE header from a funded Solana wallet is required to run each search.",
-    "mcp": {
-      "type": "none",
-      "url": null
-    },
-    "free_tier": "paid only: 0.06 USDC per API request via x402 v2 on Solana mainnet; a limited browser demo is available separately",
-    "sdk": [],
-    "openapi": "https://humanshot.dev/openapi.json",
-    "llms_txt": "https://humanshot.dev/llms.txt",
-    "desc_en": "Lets an agent retrieve ChatGPT web search answers and available source URLs from a chosen region in South Korea, Japan, or the United States.",
-    "desc_pl": "Pozwala agentowi pobierać odpowiedzi z wyszukiwania internetowego ChatGPT i dostępne adresy źródeł dla wybranego regionu w Korei Południowej, Japonii lub Stanach Zjednoczonych.",
-    "notes": "Send a JSON prompt to POST /v1/chat, with KR (Seoul), JP (Tokyo), or US (Oregon) as the optional region. An unsigned request returns HTTP 402 with PAYMENT-REQUIRED and does not run a search. Retry the same body only with the payment signature produced by a compatible x402 client.",
-    "verified": "2026-12-01",
-    "free_plan": {
-      "kind": "none",
-      "source_url": "https://humanshot.dev/.well-known/x402.json",
-      "checked_at": "2026-12-01"
-    },
-    "base_url": "https://humanshot.dev",
-    "operations": [
-      "answer-engine",
-      "web-search"
-    ]
-  },
-  {
-    "id": "revenue-scout",
-    "name": "Revenue Scout",
-    "category": "social-media",
-    "homepage": "https://revenuescout.ai/",
-    "docs": "https://revenuescout.ai/product/agents",
-    "auth": "api_key",
-    "auth_hint": "Scoped API key created in Revenue Scout under Settings → API & MCP, sent as Authorization: Bearer <REVENUE_SCOUT_API_KEY>.",
-    "mcp": {
-      "type": "official",
-      "url": "https://revenuescout.ai/api/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://revenuescout.ai/api/mcp",
-      "tools": [
-        "rs_read_capabilities",
-        "rs_read_prospects"
-      ],
-      "source_url": "https://revenuescout.ai/product/agents",
-      "checked_at": "2026-12-03"
-    },
-    "free_tier": "trial: 2,000 one-time welcome credits per verified customer, no payment card; no recurring free credit refill",
-    "sdk": [],
-    "openapi": null,
-    "llms_txt": null,
-    "desc_en": "Read vetted social media leads, original posts, and prepared replies for the brands your Revenue Scout key can access.",
-    "desc_pl": "Odczytuje zweryfikowane szanse sprzedażowe z mediów społecznościowych, oryginalne posty i szkice odpowiedzi dla marek dostępnych przy użyciu klucza Revenue Scout.",
-    "notes": "Reading saved leads does not start a search. New searches use credits and require separate authorization. Publish social replies from your own account after review.",
-    "verified": "2026-12-03",
-    "free_plan": {
-      "kind": "trial",
-      "requires_card": false,
-      "quota": "2,000 welcome credits per verified customer",
-      "period": "one_time",
-      "source_url": "https://revenuescout.ai/pricing",
-      "checked_at": "2026-12-03"
-    },
-    "auth_scheme": {
-      "type": "http",
-      "scheme": "bearer",
-      "format": "Authorization: Bearer $REVENUE_SCOUT_API_KEY",
-      "source_url": "https://revenuescout.ai/product/agents",
-      "checked_at": "2026-12-03"
-    }
-  },
-  {
-    "id": "vidmoat-api",
-    "name": "Vidmoat API",
-    "category": "video-generation",
-    "homepage": "https://www.vidmoat.com",
-    "docs": "https://developer.vidmoat.com/developer/docs/build",
-    "auth": "api_key",
-    "auth_hint": "Authorization: Bearer <VIDMOAT_API_KEY> (key prefix vmk_)",
-    "mcp": {
-      "type": "official",
-      "url": "https://api.vidmoat.com/api/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://api.vidmoat.com/api/mcp",
-      "covers_full_api": false,
-      "source_url": "https://developer.vidmoat.com/developer/docs/build",
-      "checked_at": "2026-12-10"
-    },
-    "free_tier": "paid only for live keys: test keys are free on every plan; live keys need the Studio plan ($49/month)",
-    "sdk": [],
-    "openapi": "https://api.vidmoat.com/openapi.json",
-    "llms_txt": null,
-    "desc_en": "Lets an agent import footage, edit a multi-track timeline, transcribe, generate speech and render MP4s on a hosted AI video editor via REST or a remote MCP server.",
-    "desc_pl": "Pozwala agentowi importować materiał, edytować wielościeżkową oś czasu, transkrybować, generować mowę i renderować pliki MP4 w hostowanym edytorze wideo AI przez REST lub zdalny serwer MCP.",
-    "notes": "Hosted service. Test keys work on every plan; live keys and live MCP need Studio or above. MCP auth is OAuth or a Bearer API key minted at https://www.vidmoat.com/dashboard/api.",
-    "verified": "2026-12-10",
-    "auth_scheme": {
-      "type": "http",
-      "scheme": "bearer",
-      "format": "Authorization: Bearer <VIDMOAT_API_KEY>",
-      "source_url": "https://api.vidmoat.com/openapi.json",
-      "checked_at": "2026-12-10"
-    },
-    "base_url": "https://api.vidmoat.com/v1",
-    "operations": [
-      "video-editing"
-    ]
-  },
-  {
-    "id": "rixl-api",
-    "name": "Rixl API",
-    "category": "cloud-hosting",
-    "homepage": "https://rixl.com",
-    "docs": "https://developers.rixl.com",
-    "auth": "api_key",
-    "auth_hint": "X-API-Key: <api_key> (or Authorization: Bearer <jwt>)",
-    "mcp": {
-      "type": "official",
-      "url": "https://api.rixl.com/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://api.rixl.com/mcp",
-      "source_url": "https://developers.rixl.com/llms.txt",
-      "checked_at": "2026-12-10"
-    },
-    "free_tier": "Free tier ($0/month): 50 GB video storage, 1 GB image storage, up to 3 team members, 100 API calls/hour",
-    "sdk": [
-      "typescript",
-      "javascript"
-    ],
-    "openapi": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
-    "llms_txt": "https://developers.rixl.com/llms.txt",
-    "desc_en": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.",
-    "desc_pl": "API infrastruktury multimedialnej dla wideo, obrazów i feedów z adaptacyjnym transkodowaniem HLS, automatyczną optymalizacją, analityką i wielojęzycznymi SDK.",
-    "notes": "Hosted Streamable HTTP MCP endpoint at https://api.rixl.com/mcp using X-API-Key header.",
-    "verified": "2026-12-10",
-    "free_plan": {
-      "kind": "free_tier",
-      "requires_card": false,
-      "quota": "50 GB video storage, 1 GB image storage, 100 API calls/hour",
-      "period": "month",
-      "source_url": "https://rixl.com/pricing",
-      "checked_at": "2026-12-10"
-    },
-    "auth_scheme": {
-      "type": "apiKey",
-      "in": "header",
-      "name": "X-API-Key",
-      "format": "X-API-Key: <API_KEY>",
-      "source_url": "https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml",
-      "checked_at": "2026-12-10"
-    },
-    "base_url": "https://api.rixl.com",
-    "rate_limits": {
-      "summary": "Free tier includes 100 API calls/hour",
-      "source_url": "https://rixl.com/pricing",
-      "checked_at": "2026-12-10"
-    },
-    "operations": [
-      "video-hosting",
-      "image-editing"
-    ]
-  },
-  {
-    "id": "lead-scorer-mcp",
-    "name": "Lead Scorer MCP",
-    "category": "crm-support-marketing",
-    "homepage": "https://lead-scorer.com/mcp-server",
-    "docs": "https://lead-scorer.com/docs/mcp",
-    "auth": "oauth2",
-    "auth_hint": "The MCP client opens the OAuth sign-in for the Lead Scorer workspace.",
-    "mcp": {
-      "type": "official",
-      "url": "https://mcp.lead-scorer.com/mcp",
-      "maintainer": "vendor",
-      "remote_url": "https://mcp.lead-scorer.com/mcp",
-      "source_url": "https://lead-scorer.com/docs/mcp",
-      "checked_at": "2026-12-13"
-    },
-    "free_tier": "free CRM plan with standard MCP access; some enrichment tools consume credits",
-    "sdk": [],
-    "openapi": null,
-    "llms_txt": null,
-    "desc_en": "Monitor market posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities through closing in a shared B2B workspace.",
-    "desc_pl": "Monitoruj wpisy i komentarze, planuj zatwierdzone publikacje na LinkedInie, oceniaj potencjalnych klientów i śledź szanse sprzedażowe aż do zamknięcia w firmowej przestrzeni CRM.",
-    "notes": "The MCP uses Streamable HTTP. Scheduling approved content requires the appropriate workspace permissions. Companion plugin: https://lead-scorer.com/plugin",
-    "verified": "2026-12-13"
   }
 ]
