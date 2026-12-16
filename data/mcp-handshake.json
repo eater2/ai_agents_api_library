@@ -522,10 +522,10 @@
   "url": "https://mcp-v2.laratranslate.com/v1"
  },
  "leonardo-ai-api": {
-  "checked_at": "2026-12-16T15:39Z",
-  "detail": "410 other",
-  "status": "not_mcp",
-  "url": "https://mcp.leonardo.ai/v1/mcp"
+  "checked_at": "2026-12-16T21:08Z",
+  "detail": 401,
+  "status": "auth_oauth",
+  "url": "https://mcp.leonardo.ai/v2/mcp"
  },
  "letta": {
   "checked_at": "2026-12-16T15:39Z",
@@ -803,12 +803,6 @@
   "status": "ok",
   "url": "https://mcp.retellai.com"
  },
- "riza": {
-  "checked_at": "2026-12-16T15:39Z",
-  "detail": "URLError",
-  "status": "down",
-  "url": "https://mcp.riza.io/code-interpreter"
- },
  "runway-api": {
   "checked_at": "2026-12-16T15:39Z",
   "detail": 401,
@@ -966,10 +960,10 @@
   "url": "https://api.telnyx.com/v2/mcp"
  },
  "tencent-edgeone-pages": {
-  "checked_at": "2026-12-16T15:39Z",
-  "detail": "404 html",
-  "status": "not_mcp",
-  "url": "https://mcp-on-edge.edgeone.app/mcp-server"
+  "checked_at": "2026-12-16T21:08Z",
+  "detail": 401,
+  "status": "auth_oauth",
+  "url": "https://makers-mcp.edgeone.ai"
  },
  "tinybird": {
   "checked_at": "2026-12-16T15:39Z",

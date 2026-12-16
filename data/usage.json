@@ -3331,14 +3331,12 @@
  "leonardo-ai-api": {
   "mcp_config": {
    "transport": "streamable-http",
-   "url": "https://mcp.leonardo.ai/v1/mcp",
-   "headers": {
-    "API-Key": "$LEONARDO_API_KEY"
-   },
-   "oauth": false,
+   "url": "https://mcp.leonardo.ai/v2/mcp",
+   "headers": null,
+   "oauth": true,
    "docs_only": false,
    "source_url": "https://docs.leonardo.ai/docs/connect-to-leonardoai-mcp",
-   "checked_at": "2026-09-24"
+   "checked_at": "2026-12-16"
   },
   "call": {
    "async": "Async: the response only has generationId; fetch the images with the 'Get a Single Generation' endpoint (https://docs.leonardo.ai/reference/getgenerationbyid) or receive them via the webhook callback URL set on the API key (https://docs.leonardo.ai/docs/guide-to-the-webhook-callback-feature)",
@@ -5598,27 +5596,6 @@
    "checked_at": "2026-09-24"
   }
  },
- "remove-bg-api": {
-  "call": {
-   "operation": "remove the background from an image",
-   "method": "POST",
-   "url": "https://api.remove.bg/v1.0/removebg",
-   "example": "curl -H \"X-Api-Key: $REMOVE_BG_API_KEY\" -F image_url=https://www.remove.bg/example.jpg -F size=auto -f https://api.remove.bg/v1.0/removebg -o no-bg.png",
-   "response_fields": [
-    "body (PNG/JPG/WebP image bytes)",
-    "X-Credits-Charged header",
-    "X-Type header"
-   ],
-   "async": null,
-   "source_url": "https://www.remove.bg/api",
-   "checked_at": "2026-09-24"
-  },
-  "unit_price": {
-   "summary": "1 credit per full-resolution image (preview 0.25 credit); pay-as-you-go 10 credits for $9 down to 8,000 for $1,699; subscriptions from $9/mo for 40 credits",
-   "source_url": "https://www.remove.bg/pricing",
-   "checked_at": "2026-09-24"
-  }
- },
  "render-api": {
   "mcp_config": {
    "transport": "streamable-http",
@@ -5798,70 +5775,6 @@
   "unit_price": {
    "summary": "Reverb ASR: $0.20 per hour English, $0.30 per hour other languages (per-second billing, 15 s minimum)",
    "source_url": "https://www.rev.ai/pricing",
-   "checked_at": "2026-09-24"
-  }
- },
- "riza": {
-  "mcp_config": {
-   "url": "https://mcp.riza.io/code-interpreter",
-   "headers": {
-    "Authorization": "Bearer $RIZA_API_KEY"
-   },
-   "oauth": false,
-   "env": [
-    "RIZA_API_KEY"
-   ],
-   "docs_only": false,
-   "source_url": "https://docs.riza.io/getting-started/mcp-servers",
-   "checked_at": "2026-09-24"
-  },
-  "call": {
-   "operation": "execute untrusted Python code in a sandbox",
-   "method": "POST",
-   "url": "https://api.riza.io/v1/execute",
-   "example": "curl https://api.riza.io/v1/execute -H \"Content-Type: application/json\" -H \"Authorization: Bearer $RIZA_API_KEY\" -d '{\"language\":\"python\",\"code\":\"import sys\\nprint(sys.stdin.read()[::-1])\",\"stdin\":\"Hello\"}'",
-   "response_fields": [
-    "exit_code",
-    "stdout",
-    "stderr"
-   ],
-   "async": null,
-   "source_url": "https://docs.riza.io/api-reference/command/execute-code",
-   "checked_at": "2026-09-24"
-  }
- },
- "runloop": {
-  "mcp_config": {
-   "transport": "stdio",
-   "command": "npx",
-   "args": [
-    "-y",
-    "@runloop/api-client-mcp"
-   ],
-   "env": [
-    "RUNLOOP_API_KEY"
-   ],
-   "docs_only": false,
-   "source_url": "https://github.com/runloopai/api-client-ts/tree/main/packages/mcp-server",
-   "checked_at": "2026-09-24"
-  },
-  "call": {
-   "operation": "create a devbox",
-   "method": "POST",
-   "url": "https://api.runloop.ai/v1/devboxes",
-   "example": "curl -X POST https://api.runloop.ai/v1/devboxes -H \"Authorization: Bearer $RUNLOOP_API_KEY\" -H \"Content-Type: application/json\" -d '{\"name\":\"agent-box\"}'",
-   "response_fields": [
-    "id",
-    "status",
-    "name"
-   ],
-   "async": "poll GET https://api.runloop.ai/v1/devboxes/{id} until status is running",
-   "source_url": "https://docs.runloop.ai/api-reference/devbox/create-a-devbox",
-   "checked_at": "2026-09-24"
-  },
-  "unit_price": {
-   "summary": "Devbox: $0.108 per CPU-hour + $0.0252 per GB-hour memory; blueprint build $0.252/hour",
-   "source_url": "https://www.runloop.ai/pricing",
    "checked_at": "2026-09-24"
   }
  },
@@ -6909,12 +6822,12 @@
  "tencent-edgeone-pages": {
   "mcp_config": {
    "transport": "streamable-http",
-   "url": "https://mcp-on-edge.edgeone.app/mcp-server",
+   "url": "https://makers-mcp.edgeone.ai",
    "headers": null,
-   "oauth": false,
+   "oauth": true,
    "docs_only": false,
    "source_url": "https://pages.edgeone.ai/document/mcp",
-   "checked_at": "2026-09-24"
+   "checked_at": "2026-12-16"
   }
  },
  "tencent-hunyuan3d-api": {
@@ -8026,21 +7939,6 @@
    "countries": "full list: https://docs.aws.amazon.com/sms-voice/latest/userguide/phone-numbers-sms-by-country.html (price CSV covers 246 destinations)",
    "countries_source": "https://docs.aws.amazon.com/sms-voice/latest/userguide/phone-numbers-sms-by-country.html",
    "checked_at": "2026-09-25"
-  }
- },
- "beatoven-ai-api": {
-  "call": {
-   "async": "Poll GET https://public-api.beatoven.ai/api/v1/tasks/{task_id} until status = composed; the track URL is meta.track_url (stems in meta.stems_url).",
-   "checked_at": "2026-09-25",
-   "example": "curl -X POST \"https://public-api.beatoven.ai/api/v1/tracks/compose\" -H \"Authorization: Bearer $BEATOVEN_API_KEY\" -H \"Content-Type: application/json\" -d '{\"prompt\": {\"text\": \"<PROMPT>\"}}'",
-   "method": "POST",
-   "operation": "compose a music track from a text prompt",
-   "response_fields": [
-    "status",
-    "task_id"
-   ],
-   "source_url": "https://github.com/Beatoven/public-api/blob/main/docs/api-spec.md",
-   "url": "https://public-api.beatoven.ai/api/v1/tracks/compose"
   }
  },
  "bird": {

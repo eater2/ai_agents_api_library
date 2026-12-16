@@ -1275,15 +1275,6 @@
    "fetched_at": "2026-12-14T22:51Z"
   }
  ],
- "beatoven-ai-api": [
-  {
-   "source": "sourceforge",
-   "rating": 3.8,
-   "reviews": 4,
-   "url": "https://sourceforge.net/software/product/Beatoven.ai/",
-   "fetched_at": "2026-12-14T22:51Z"
-  }
- ],
  "bentley-itwin-platform-apis": [
   {
    "source": "npm",
@@ -8470,48 +8461,6 @@
    "tag": "rhino3d",
    "questions": 88,
    "url": "https://stackoverflow.com/questions/tagged/rhino3d",
-   "fetched_at": "2026-12-14T22:51Z"
-  }
- ],
- "riza": [
-  {
-   "source": "npm",
-   "package": "@riza-io/api",
-   "downloads_month": 34736,
-   "url": "https://www.npmjs.com/package/@riza-io/api",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "pypi",
-   "package": "rizaio",
-   "downloads_month": 67526,
-   "url": "https://pypi.org/project/rizaio/",
-   "fetched_at": "2026-12-14T22:51Z"
-  }
- ],
- "runloop": [
-  {
-   "source": "github",
-   "repo": "runloopai/api-client-ts",
-   "stars": 34,
-   "forks": 3,
-   "pushed_at": "2026-12-10",
-   "archived": false,
-   "url": "https://github.com/runloopai/api-client-ts",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "npm",
-   "package": "@runloop/api-client",
-   "downloads_month": 119272,
-   "url": "https://www.npmjs.com/package/@runloop/api-client",
-   "fetched_at": "2026-12-14T22:51Z"
-  },
-  {
-   "source": "pypi",
-   "package": "runloop_api_client",
-   "downloads_month": 271592,
-   "url": "https://pypi.org/project/runloop_api_client/",
    "fetched_at": "2026-12-14T22:51Z"
   }
  ],

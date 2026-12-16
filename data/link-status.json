@@ -314,8 +314,8 @@
  "leonardo-ai-api": {
   "checked_at": "2026-12-14",
   "docs": "ok",
-  "mcp": "broken",
-  "mcp_detail": 410
+  "mcp": "reachable",
+  "mcp_detail": 401
  },
  "openai-images-api-gpt-image": {
   "checked_at": "2026-12-14",
@@ -328,10 +328,6 @@
   "mcp": "reachable",
   "openapi": "ok",
   "llms_txt": "ok"
- },
- "remove-bg-api": {
-  "checked_at": "2026-12-14",
-  "docs": "ok"
  },
  "stability-ai-platform-api": {
   "checked_at": "2026-12-14",
@@ -481,10 +477,6 @@
   "docs": "ok",
   "mcp": "ok",
   "llms_txt": "ok"
- },
- "beatoven-ai-api": {
-  "checked_at": "2026-12-14",
-  "docs": "ok"
  },
  "elevenlabs-music-api": {
   "checked_at": "2026-12-14",
@@ -796,19 +788,6 @@
   "checked_at": "2026-12-14",
   "docs": "ok"
  },
- "riza": {
-  "checked_at": "2026-12-14",
-  "docs": "ok",
-  "mcp": "error",
-  "mcp_detail": "timeout",
-  "llms_txt": "ok"
- },
- "runloop": {
-  "checked_at": "2026-12-14",
-  "docs": "ok",
-  "mcp": "ok",
-  "llms_txt": "ok"
- },
  "vercel-sandbox": {
   "checked_at": "2026-12-14",
   "docs": "ok",
@@ -953,8 +932,8 @@
  "tencent-edgeone-pages": {
   "checked_at": "2026-12-14",
   "docs": "ok",
-  "mcp": "broken",
-  "mcp_detail": 404,
+  "mcp": "reachable",
+  "mcp_detail": 401,
   "llms_txt": "ok"
  },
  "vercel-api": {

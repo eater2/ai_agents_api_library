@@ -1440,24 +1440,6 @@
   "stackoverflow_tag": "rhino3d",
   "checked_at": "2026-10-14"
  },
- "riza": {
-  "npm": [
-   "@riza-io/api"
-  ],
-  "pypi": [
-   "rizaio"
-  ],
-  "checked_at": "2026-10-14"
- },
- "runloop": {
-  "npm": [
-   "@runloop/api-client"
-  ],
-  "pypi": [
-   "runloop_api_client"
-  ],
-  "checked_at": "2026-10-14"
- },
  "runway-api": {
   "npm": [
    "@runwayml/sdk"
