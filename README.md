@@ -11,23 +11,23 @@
 <table align="right" width="300">
 <tr><th colspan="2" align="center">AI Agents API Library</th></tr>
 <tr><td><b>Type</b></td><td>API & MCP catalog</td></tr>
-<tr><td><b>Entries</b></td><td>346</td></tr>
+<tr><td><b>Entries</b></td><td>347</td></tr>
 <tr><td><b>Categories</b></td><td>30</td></tr>
-<tr><td><b>Official MCP servers</b></td><td>245</td></tr>
+<tr><td><b>Official MCP servers</b></td><td>246</td></tr>
 <tr><td><b>Languages</b></td><td>English, Polish</td></tr>
 <tr><td><b>Format</b></td><td>JSON, Markdown, HTML, llms.txt</td></tr>
-<tr><td><b>Last checked</b></td><td>2026-12-16</td></tr>
+<tr><td><b>Last checked</b></td><td>2026-12-19</td></tr>
 <tr><td><b>License</b></td><td>CC BY 4.0 (data), MIT (code)</td></tr>
 </table>
 
-**AI Agents API Library** is an open, bilingual (English/Polish) catalog of **346 services** (each with a last-checked date) in **30 categories** that an autonomous AI agent — such as Claude, ChatGPT, Gemini or a custom LLM agent — can use **without a human in the loop**, after a one-time human step: registering an account and handing the agent an **API key**, an **OAuth token**, or a connection to an **MCP (Model Context Protocol) server**. Every entry records the documentation URL, the authentication method, the availability of an official or community MCP server, and the free tier. The list is not a directory of products with “AI” in their name; the criterion is agent operability, not branding.
+**AI Agents API Library** is an open, bilingual (English/Polish) catalog of **347 services** (each with a last-checked date) in **30 categories** that an autonomous AI agent — such as Claude, ChatGPT, Gemini or a custom LLM agent — can use **without a human in the loop**, after a one-time human step: registering an account and handing the agent an **API key**, an **OAuth token**, or a connection to an **MCP (Model Context Protocol) server**. Every entry records the documentation URL, the authentication method, the availability of an official or community MCP server, and the free tier. The list is not a directory of products with “AI” in their name; the criterion is agent operability, not branding.
 
 ## Contents
 
 1. [Machine-readable access (for AI agents)](#machine-readable-access-for-ai-agents)
 2. [Inclusion criteria](#inclusion-criteria)
 3. [Legend](#legend)
-4. [Web search](#web-search) (16) · [Web scraping and crawling](#web-scraping-and-crawling) (12) · [Browser automation and cloud browsers](#browser-automation-and-cloud-browsers) (8) · [Knowledge and research data](#knowledge-and-research-data) (19) · [Image generation and editing](#image-generation-and-editing) (9) · [Video generation and editing](#video-generation-and-editing) (15) · [Speech and audio](#speech-and-audio) (13) · [Music generation](#music-generation) (5) · [3D generation and assets](#3d-generation-and-assets) (6) · [Architecture, CAD and BIM](#architecture-cad-and-bim) (8) · [Diagrams and software architecture](#diagrams-and-software-architecture) (8) · [Design and UI](#design-and-ui) (7) · [Documents, OCR and presentations](#documents-ocr-and-presentations) (14) · [Translation and language](#translation-and-language) (6) · [Code execution sandboxes](#code-execution-sandboxes) (10) · [Developer platforms and DevOps](#developer-platforms-and-devops) (13) · [Cloud and hosting](#cloud-and-hosting) (13) · [Databases](#databases) (12) · [Vector search, memory and RAG](#vector-search-memory-and-rag) (8) · [Email, team chat and notifications](#email-team-chat-and-notifications) (10) · [SMS and messaging apps](#sms-and-messaging-apps) (12) · [Voice agents and telephony](#voice-agents-and-telephony) (9) · [Productivity and workspace](#productivity-and-workspace) (17) · [CRM, support and marketing](#crm-support-and-marketing) (9) · [Social media](#social-media) (12) · [Maps, geolocation and weather](#maps-geolocation-and-weather) (18) · [Finance, payments and market data](#finance-payments-and-market-data) (16) · [E-commerce](#e-commerce) (8) · [Automation and integration platforms](#automation-and-integration-platforms) (15) · [Model APIs and inference](#model-apis-and-inference) (18)
+4. [Web search](#web-search) (16) · [Web scraping and crawling](#web-scraping-and-crawling) (12) · [Browser automation and cloud browsers](#browser-automation-and-cloud-browsers) (8) · [Knowledge and research data](#knowledge-and-research-data) (19) · [Image generation and editing](#image-generation-and-editing) (9) · [Video generation and editing](#video-generation-and-editing) (15) · [Speech and audio](#speech-and-audio) (13) · [Music generation](#music-generation) (5) · [3D generation and assets](#3d-generation-and-assets) (6) · [Architecture, CAD and BIM](#architecture-cad-and-bim) (8) · [Diagrams and software architecture](#diagrams-and-software-architecture) (8) · [Design and UI](#design-and-ui) (7) · [Documents, OCR and presentations](#documents-ocr-and-presentations) (14) · [Translation and language](#translation-and-language) (6) · [Code execution sandboxes](#code-execution-sandboxes) (10) · [Developer platforms and DevOps](#developer-platforms-and-devops) (13) · [Cloud and hosting](#cloud-and-hosting) (13) · [Databases](#databases) (12) · [Vector search, memory and RAG](#vector-search-memory-and-rag) (8) · [Email, team chat and notifications](#email-team-chat-and-notifications) (10) · [SMS and messaging apps](#sms-and-messaging-apps) (12) · [Voice agents and telephony](#voice-agents-and-telephony) (9) · [Productivity and workspace](#productivity-and-workspace) (17) · [CRM, support and marketing](#crm-support-and-marketing) (9) · [Social media](#social-media) (13) · [Maps, geolocation and weather](#maps-geolocation-and-weather) (18) · [Finance, payments and market data](#finance-payments-and-market-data) (16) · [E-commerce](#e-commerce) (8) · [Automation and integration platforms](#automation-and-integration-platforms) (15) · [Model APIs and inference](#model-apis-and-inference) (18)
 5. [Related directories and registries](#related-directories-and-registries)
 6. [Contributing](#contributing)
 7. [See also](#see-also)
@@ -524,7 +524,7 @@ The skill tells Claude when to reach for the catalog and how to pick a service. 
 
 ## Social media
 
-*Read and publish posts, comments and videos on social platforms.* — 12 services. JSON: [`catalog/social-media.json`](catalog/social-media.json)
+*Read and publish posts, comments and videos on social platforms.* — 13 services. JSON: [`catalog/social-media.json`](catalog/social-media.json)
 
 | Service | What an agent can do | Auth | MCP | Free tier | Docs |
 |---|---|---|:-:|---|---|
@@ -539,6 +539,7 @@ The skill tells Claude when to reach for the catalog and how to pick a service. 
 | [Revenue Scout](https://revenuescout.ai/) | Read vetted social media leads, original posts, and prepared replies for the brands your Revenue Scout key can access. | API key | [✅](https://revenuescout.ai/api/mcp) | trial: 2,000 one-time welcome credits per verified customer, no payment card; no recurring free credit refill | [docs](https://revenuescout.ai/product/agents) |
 | [TikTok API](https://developers.tiktok.com)<br>⭐⭐⭐⭐⭐ **4.7**/5 · [7 reviews](https://sourceforge.net/software/product/TikTok/ "SourceForge")<br>[![App Store 4.72 from 18470724 ratings, TikTok - Videos, Shop & LIVE](https://img.shields.io/badge/iOS%20app-4.72%E2%98%85%2018.5M-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320) | Post videos/drafts and query content on TikTok via the Content Posting and Display OAuth2 REST APIs. | OAuth 2.0 | — | 🆓 Free: no fee; default 600 requests/min per endpoint; app review needed for production, unaudited clients post private-only | [docs](https://developers.tiktok.com) |
 | [X (Twitter) API](https://developer.x.com)<br>[![npm twitter-api-sdk 317676 downloads per month](https://img.shields.io/badge/npm-317.7k%2Fmonth-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/twitter-api-sdk) [![PyPI xdk 299147 downloads per month](https://img.shields.io/badge/PyPI-299.1k%2Fmonth-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/xdk/) [![GitHub issues of xdevplatform/twitter-api-typescript-sdk (sdk): 48 open, 20 fixed, median None days to fix, issue health 32/100](https://img.shields.io/badge/issues-29%25%20fixed-CB2431?logo=github&logoColor=white)](https://github.com/xdevplatform/twitter-api-typescript-sdk/issues) | Post, search, and read tweets and manage X (Twitter) content via REST API v2. | API key / OAuth | [✅](https://api.x.com/mcp) | Paid only: pay-per-usage with prepaid credits (e.g. $0.005 per Post read, $0.001 per owned read), no subscriptions and no free tier | [docs](https://docs.x.com/x-api/introduction) |
+| [XFeedAPI](https://xfeedapi.com) | Search public X posts, read profiles and timelines, and retrieve replies to a post by ID. | API key | [✅](https://mcp.xfeedapi.com/mcp) | trial: 5,000 credits for 14 days without a card, up to 20 searches per day | [docs](https://xfeedapi.com/docs) |
 | [YouTube Data API](https://developers.google.com/youtube/v3)<br>[![App Store 4.66 from 50340063 ratings, YouTube](https://img.shields.io/badge/iOS%20app-4.66%E2%98%85%2050.3M-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/us/app/youtube/id544007664) [![Stack Overflow 11538 questions](https://img.shields.io/badge/Stack%20Overflow-11.5k%20questions-F58025?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/questions/tagged/youtube-api) | Search videos, manage playlists/comments, and upload videos to YouTube via REST API. | API key / OAuth | — | 🆓 Free tier: 10,000 quota units/day plus separate caps of 100 search.list and 100 videos.insert calls/day (extendable on request) | [docs](https://developers.google.com/youtube/v3) |
 
 ## Maps, geolocation and weather
@@ -689,6 +690,6 @@ The initial candidate list was compiled from:
 4. [abitwise — AI-tools](https://github.com/abitwise/AI-tools)
 5. [Sylus — Top-rated connectors for AI tool integrations](https://www.sylus.ai/feeds/blog/top-rated-connectors-ai-tool-integrations)
 
-<sub>Generated from data/catalog.json on 2026-12-16.</sub>
+<sub>Generated from data/catalog.json on 2026-12-19.</sub>
 
 <!-- keywords: AI agent tools, agent-accessible APIs, MCP servers list, Model Context Protocol directory, tool calling APIs, LLM tools catalog, API keys for agents, Claude tools, ChatGPT actions, function calling, katalog API dla agentów AI, serwery MCP -->

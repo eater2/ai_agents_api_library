@@ -8716,5 +8716,34 @@
    "source_url": "https://lead-scorer.com/docs/mcp",
    "checked_at": "2026-12-13"
   }
+ },
+ "xfeedapi": {
+  "call": {
+   "operation": "read a public X profile by handle",
+   "method": "GET",
+   "url": "https://api.xfeedapi.com/twitter/user/info?userName={userName}",
+   "example": "curl -sS \"https://api.xfeedapi.com/twitter/user/info?userName=github\" -H \"X-API-Key: $XFEEDAPI_API_KEY\"",
+   "response_fields": [
+    "data.id",
+    "data.userName",
+    "data.followers"
+   ],
+   "async": null,
+   "source_url": "https://xfeedapi.com/openapi.json",
+   "checked_at": "2026-12-19"
+  },
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://mcp.xfeedapi.com/mcp",
+   "headers": {
+    "X-API-Key": "$XFEEDAPI_API_KEY"
+   },
+   "env": [
+    "XFEEDAPI_API_KEY"
+   ],
+   "docs_only": false,
+   "source_url": "https://xfeedapi.com/docs/hosted-mcp",
+   "checked_at": "2026-12-19"
+  }
  }
 }
