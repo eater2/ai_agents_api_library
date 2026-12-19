@@ -794,7 +794,7 @@
  },
  "bitpont": {
   "call": {
-   "operation": "list GMX markets on Arbitrum",
+   "operation": "Read GMX crypto market data on Arbitrum, including market and index token addresses",
    "method": "GET",
    "url": "https://www.bitpont.com/api/v1/read/gmx.markets",
    "example": "curl -sS https://www.bitpont.com/api/v1/read/gmx.markets",

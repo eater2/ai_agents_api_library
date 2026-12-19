@@ -17534,6 +17534,9 @@
   },
   {
     "id": "bitpont",
+    "operations": [
+      "crypto-market-data"
+    ],
     "name": "Bitpont",
     "category": "finance-payments",
     "homepage": "https://www.bitpont.com/",
