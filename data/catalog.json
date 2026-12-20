@@ -1,5 +1,27 @@
 [
   {
+    "id": "beiluo-api",
+    "name": "Beiluo API (北洛API)",
+    "category": "model-inference",
+    "homepage": "https://beiluoxi.xyz/",
+    "docs": "https://beiluoxi.xyz/help/_full.html",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <BEILUO_API_KEY>; the account dashboard issues API keys.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "paid only: usage-based pricing; no free tier claimed",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Lets an agent send chat and response requests through an independent paid third-party gateway with an OpenAI-compatible API.",
+    "desc_pl": "Umożliwia agentowi wysyłanie zapytań czatu i odpowiedzi przez niezależną, płatną bramę zewnętrzną z API zgodnym z OpenAI.",
+    "notes": "Independent third-party service, not an official service of upstream model providers. Available models and quotas depend on the API key group. No first-party MCP server or SDK is claimed. Submitted on the operator’s behalf with AI assistance; public documentation reviewed, without an authenticated API call.",
+    "verified": "2026-12-21",
+    "base_url": "https://beiluoxi.xyz/v1"
+  },
+  {
     "id": "agentseo",
     "name": "AgentSEO",
     "category": "web-search",
