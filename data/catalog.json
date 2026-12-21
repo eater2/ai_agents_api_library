@@ -17554,7 +17554,7 @@
         "bitpont_callTool"
       ],
       "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
-      "checked_at": "2026-12-18"
+      "checked_at": "2026-12-21"
     },
     "free_tier": "Free public reads, 30 request units per minute per IP by default, subject to shared limits.",
     "sdk": [
@@ -17565,25 +17565,25 @@
     "desc_en": "Look up token contract addresses and decimals by network or list GMX markets and their underlying assets on Arbitrum.",
     "desc_pl": "Agent może sprawdzić adresy kontraktów i liczbę miejsc po przecinku dla tokenów w wybranej sieci lub pobrać listę rynków GMX i ich aktywów bazowych w sieci Arbitrum.",
     "notes": "Bridge token lists may be incomplete when state is partial. Trading requires separate wallet authorization.",
-    "verified": "2026-12-18",
+    "verified": "2026-12-21",
     "free_plan": {
       "kind": "no_key",
       "requires_card": false,
       "quota": "30 request units per minute per IP by default, subject to shared limits",
       "period": null,
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-18"
+      "checked_at": "2026-12-21"
     },
     "auth_scheme": {
       "type": "none",
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-18"
+      "checked_at": "2026-12-21"
     },
     "base_url": "https://www.bitpont.com/api/v1",
     "rate_limits": {
       "summary": "30 request units per minute per IP by default, subject to shared limits",
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-18"
+      "checked_at": "2026-12-21"
     }
   },
   {

@@ -806,7 +806,16 @@
     "data.markets[].index"
    ],
    "source_url": "https://www.bitpont.com/assets/docs/bitpont-openapi.json",
-   "checked_at": "2026-12-18"
+   "checked_at": "2026-12-21"
+  },
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://www.bitpont.com/api/v1/mcp",
+   "headers": null,
+   "oauth": false,
+   "docs_only": false,
+   "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+   "checked_at": "2026-12-21"
   }
  },
  "black-forest-labs-flux-api": {
