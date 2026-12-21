@@ -1027,6 +1027,30 @@
    "checked_at": "2026-09-24"
   }
  },
+ "btcmox": {
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://www.btcmox.com/api/v1/mcp",
+   "headers": null,
+   "oauth": false,
+   "docs_only": false,
+   "source_url": "https://www.btcmox.com/api-documentation/#connect-mcp",
+   "checked_at": "2026-12-21"
+  },
+  "call": {
+   "operation": "estimate a Bitcoin transaction fee",
+   "method": "POST",
+   "url": "https://www.btcmox.com/api/v1/research/bitcoin-fee",
+   "example": "curl -sS https://www.btcmox.com/api/v1/research/bitcoin-fee -H 'Content-Type: application/json' -d '{\"vbytes\":141,\"sat_per_vbyte\":12}'",
+   "response_fields": [
+    "data.fee_sats",
+    "data.fee_btc"
+   ],
+   "async": null,
+   "source_url": "https://www.btcmox.com/api-documentation/#public-research-api",
+   "checked_at": "2026-12-21"
+  }
+ },
  "calendly-api": {
   "call": {
    "operation": "book a meeting (create an event invitee)",

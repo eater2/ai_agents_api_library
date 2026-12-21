@@ -43777,6 +43777,68 @@
     }
   },
   {
+    "id": "btcmox",
+    "name": "BTCMox Public Research API",
+    "category": "finance-payments",
+    "homepage": "https://www.btcmox.com/",
+    "docs": "https://www.btcmox.com/api-documentation/#public-research-api",
+    "auth": "none",
+    "auth_hint": "No credentials for public research routes or the hosted MCP server.",
+    "mcp": {
+      "type": "official",
+      "url": "https://www.btcmox.com/api/v1/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://www.btcmox.com/api/v1/mcp",
+      "tools": [
+        "search_pages",
+        "read_page",
+        "get_daily_reference_rates",
+        "estimate_bitcoin_fee",
+        "aave-health-factor-calculator",
+        "funding-rate-calculator",
+        "order-book-slippage-calculator"
+      ],
+      "source_url": "https://www.btcmox.com/api-documentation/#connect-mcp",
+      "checked_at": "2026-12-21",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": {
+        "transport": "streamable-http",
+        "url": "https://www.btcmox.com/api/v1/mcp",
+        "headers": null,
+        "oauth": false,
+        "docs_only": false,
+        "source_url": "https://www.btcmox.com/api-documentation/#connect-mcp",
+        "checked_at": "2026-12-21"
+      }
+    },
+    "free_tier": "free public research tools without an account or API key. Licensed market data endpoints are separate.",
+    "sdk": [],
+    "openapi": "https://www.btcmox.com/api/v1/research/openapi.json",
+    "llms_txt": "https://www.btcmox.com/llms.txt",
+    "desc_en": "Estimate Bitcoin transaction fees, model perpetual funding payments and calculate DeFi collateral risk from supplied inputs.",
+    "notes": "Use the public /api/v1/research routes. Calculations involving order books or positions use snapshots supplied by the caller.",
+    "verified": "2026-12-21",
+    "no_auth": true,
+    "call": {
+      "operation": "estimate a Bitcoin transaction fee",
+      "method": "POST",
+      "url": "https://www.btcmox.com/api/v1/research/bitcoin-fee",
+      "example": "curl -sS https://www.btcmox.com/api/v1/research/bitcoin-fee -H 'Content-Type: application/json' -d '{\"vbytes\":141,\"sat_per_vbyte\":12}'",
+      "response_fields": [
+        "data.fee_sats",
+        "data.fee_btc"
+      ],
+      "async": null,
+      "source_url": "https://www.btcmox.com/api-documentation/#public-research-api",
+      "checked_at": "2026-12-21"
+    },
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": true,
+    "stale": false
+  },
+  {
     "id": "coinbase-cdp-x402",
     "name": "Coinbase (CDP / x402)",
     "category": "finance-payments",
