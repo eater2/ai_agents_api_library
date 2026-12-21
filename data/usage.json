@@ -8716,5 +8716,31 @@
    "source_url": "https://lead-scorer.com/docs/mcp",
    "checked_at": "2026-12-13"
   }
+ },
+ "b2b-influencers": {
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://b2binfluencer.marketing/mcp",
+   "headers": null,
+   "oauth": false,
+   "docs_only": false,
+   "source_url": "https://b2binfluencer.marketing/for-agents/",
+   "checked_at": "2026-12-21"
+  },
+  "call": {
+   "operation": "find cybersecurity podcasts",
+   "method": "GET",
+   "url": "https://b2binfluencer.marketing/api/publications?kind=podcast&topic=cybersecurity&limit=3",
+   "example": "curl -fsS 'https://b2binfluencer.marketing/api/publications?kind=podcast&topic=cybersecurity&limit=3'",
+   "response_fields": [
+    "total",
+    "results[].id",
+    "results[].kind",
+    "results[].name"
+   ],
+   "async": null,
+   "source_url": "https://b2binfluencer.marketing/openapi.json",
+   "checked_at": "2026-12-21"
+  }
  }
 }
