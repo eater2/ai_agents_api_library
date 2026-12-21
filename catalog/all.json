@@ -49132,6 +49132,35 @@
     "reviews_url": "https://raw.githubusercontent.com/eater2/ai_agents_api_library/main/catalog/reviews/anthropic-claude-api.json"
   },
   {
+    "id": "code-by-ai",
+    "name": "Code By AI",
+    "category": "model-inference",
+    "homepage": "https://codebyai.net",
+    "docs": "https://codebyai.net/docs",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <CODEBYAI_API_KEY>",
+    "mcp": {
+      "type": "none",
+      "url": null,
+      "domain_verified": null,
+      "kind": "none",
+      "config": null
+    },
+    "free_tier": "paid only: USD prepaid balance, $5 minimum top-up, no subscription plans",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://codebyai.net/llms.txt",
+    "desc_en": "Lets an agent call 74 text models (75 API IDs) across 14 families and 23 image models through one prepaid API gateway that accepts Anthropic Messages, OpenAI Responses, OpenAI Chat Completions and Gemini generateContent, and works with 12 coding agents and IDEs.",
+    "notes": "Third-party gateway, independent of Anthropic, OpenAI, Google, xAI and DeepSeek. Minimum top-up $5. Canonical facts (Dec 15, 2026): https://codebyai.net/facts",
+    "verified": "2026-12-21",
+    "base_url": "https://www.codebyai.net/api/agent/v1",
+    "no_auth": false,
+    "has_free_tier": false,
+    "has_trial": false,
+    "no_card": false,
+    "stale": false
+  },
+  {
     "id": "cohere-api",
     "name": "Cohere API",
     "category": "model-inference",
