@@ -15147,6 +15147,34 @@
     ]
   },
   {
+    "id": "b2b-influencers",
+    "name": "B2B Influencers",
+    "category": "crm-support-marketing",
+    "homepage": "https://b2binfluencer.marketing/",
+    "docs": "https://b2binfluencer.marketing/for-agents/",
+    "auth": "none",
+    "auth_hint": "No credentials required for read-only requests.",
+    "mcp": {
+      "type": "official",
+      "url": "https://b2binfluencer.marketing/mcp",
+      "remote_url": "https://b2binfluencer.marketing/mcp",
+      "maintainer": "vendor",
+      "source_url": "https://b2binfluencer.marketing/for-agents/",
+      "checked_at": "2026-12-21"
+    },
+    "free_tier": "Free read-only API and MCP access without a key.",
+    "sdk": [],
+    "openapi": "https://b2binfluencer.marketing/openapi.json",
+    "llms_txt": "https://b2binfluencer.marketing/llms.txt",
+    "desc_en": "Find B2B creators, newsletters and podcasts by topic and compare their past sponsors and published rates.",
+    "desc_pl": "Wyszukaj twórców B2B, newslettery i podcasty według tematu, a następnie porównaj ich dotychczasowych sponsorów i opublikowane stawki.",
+    "notes": "A creator and a podcast can share an ID. Keep both kind and id when caching lookup results.",
+    "verified": "2026-12-21",
+    "operations": [
+      "social-data"
+    ]
+  },
+  {
     "id": "hubspot-api",
     "name": "HubSpot API",
     "category": "crm-support-marketing",
