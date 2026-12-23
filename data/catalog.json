@@ -19927,6 +19927,36 @@
     ]
   },
   {
+    "id": "fruit-ai-relay",
+    "name": "Fruit AI Relay",
+    "category": "model-inference",
+    "homepage": "https://www.cscxigua.com/",
+    "docs": "https://www.cscxigua.com/en/",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <CSCXIGUA_API_KEY> for OpenAI-compatible clients; ANTHROPIC_AUTH_TOKEN=<key> for Claude Code and other Anthropic-compatible clients.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "paid only: per-token billing from a prepaid USD balance; new accounts receive no signup credit and there is no free tier or trial; top-ups start at USD 1 (CNY 6.8 = USD 1), balance does not expire",
+    "free_plan": {
+      "kind": "none",
+      "source_url": "https://www.cscxigua.com/en/",
+      "checked_at": "2026-12-22"
+    },
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://www.cscxigua.com/llms.txt",
+    "desc_en": "Lets an agent send chat completion requests to Claude, GPT, Gemini and DeepSeek models with one API key through an OpenAI-compatible or an Anthropic-compatible endpoint, billed per token from a prepaid USD balance.",
+    "desc_pl": "Pozwala agentowi wysyłać zapytania o uzupełnienie czatu do modeli Claude, GPT, Gemini i DeepSeek przez jeden klucz API, korzystając z punktu końcowego zgodnego z OpenAI lub z Anthropic, z rozliczeniem za token z przedpłaconego salda USD.",
+    "notes": "OpenAI-compatible base URL https://api.cscxigua.com/v1 (chat path /v1/chat/completions); Anthropic-compatible base URL https://api.cscxigua.com (path /v1/messages). For Claude Code set ANTHROPIC_BASE_URL to the host without /v1 and ANTHROPIC_AUTH_TOKEN to the key. No free credit and no free model: calls from a zero-balance account return HTTP 403 INSUFFICIENT_BALANCE, so top up first (USD 1 / 5 / 10 / 20 / 50 tiers paid by Alipay in the workbench, or a balance card). One store account per public IP address. The dashboard, order flow and guides are in Chinese; the linked English page is the operator's own summary. No official SDK; existing OpenAI and Anthropic SDKs work. Prices are per million input and output tokens in USD.",
+    "verified": "2026-12-22",
+    "operations": [
+      "llm-inference"
+    ],
+    "base_url": "https://api.cscxigua.com/v1"
+  },
+  {
     "id": "google-gemini-api",
     "name": "Google Gemini API",
     "category": "model-inference",
