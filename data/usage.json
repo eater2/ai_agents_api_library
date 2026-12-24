@@ -792,6 +792,32 @@
    "url": "https://api.bigcommerce.com/stores/{store_hash}/v3/catalog/products"
   }
  },
+ "bitpont": {
+  "call": {
+   "operation": "Read GMX crypto market data on Arbitrum, including market and index token addresses",
+   "method": "GET",
+   "url": "https://www.bitpont.com/api/v1/read/gmx.markets",
+   "example": "curl -sS https://www.bitpont.com/api/v1/read/gmx.markets",
+   "response_fields": [
+    "state",
+    "data.network",
+    "data.markets[].symbol",
+    "data.markets[].address",
+    "data.markets[].index"
+   ],
+   "source_url": "https://www.bitpont.com/assets/docs/bitpont-openapi.json",
+   "checked_at": "2026-12-21"
+  },
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://www.bitpont.com/api/v1/mcp",
+   "headers": null,
+   "oauth": false,
+   "docs_only": false,
+   "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+   "checked_at": "2026-12-21"
+  }
+ },
  "black-forest-labs-flux-api": {
   "call": {
    "operation": "generate an image from a text prompt (FLUX.2 [pro])",
