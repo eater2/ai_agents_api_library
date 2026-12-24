@@ -17564,7 +17564,7 @@
     "desc_en": "Estimate Bitcoin transaction fees, model perpetual funding payments and calculate DeFi collateral risk from supplied inputs.",
     "desc_pl": "Obliczaj opłaty za transakcje w sieci Bitcoin, symuluj płatności z tytułu finansowania kontraktów bezterminowych i oceniaj ryzyko związane z zabezpieczeniem w DeFi.",
     "notes": "Use the public /api/v1/research routes. Calculations involving order books or positions use snapshots supplied by the caller.",
-    "verified": "2026-12-21"
+    "verified": "2026-12-24"
   },
   {
     "id": "coinbase-cdp-x402",
