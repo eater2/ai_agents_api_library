@@ -16,7 +16,7 @@
 <tr><td><b>Oficjalne serwery MCP</b></td><td>246</td></tr>
 <tr><td><b>Języki</b></td><td>angielski, polski</td></tr>
 <tr><td><b>Format</b></td><td>JSON, Markdown, HTML, llms.txt</td></tr>
-<tr><td><b>Ostatnie sprawdzenie</b></td><td>2026-12-21</td></tr>
+<tr><td><b>Ostatnie sprawdzenie</b></td><td>2026-12-24</td></tr>
 <tr><td><b>Licencja</b></td><td>CC BY 4.0 (dane), MIT (kod)</td></tr>
 </table>
 
@@ -644,6 +644,6 @@ Początkowa lista kandydatów została zebrana z:
 4. [abitwise — AI-tools](https://github.com/abitwise/AI-tools)
 5. [Sylus — Top-rated connectors for AI tool integrations](https://www.sylus.ai/feeds/blog/top-rated-connectors-ai-tool-integrations)
 
-<sub>Wygenerowano z data/catalog.json dnia 2026-12-21.</sub>
+<sub>Wygenerowano z data/catalog.json dnia 2026-12-24.</sub>
 
 <!-- keywords: AI agent tools, agent-accessible APIs, MCP servers list, Model Context Protocol directory, tool calling APIs, LLM tools catalog, API keys for agents, Claude tools, ChatGPT actions, function calling, katalog API dla agentów AI, serwery MCP -->
