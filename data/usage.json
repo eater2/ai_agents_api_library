@@ -2136,6 +2136,38 @@
    "url": "https://financialmodelingprep.com/stable/quote?symbol={symbol}"
   }
  },
+ "fetchdelta": {
+  "call": {
+   "operation": "preview the Markdown and tables of a public page without payment",
+   "method": "GET",
+   "url": "https://fetchdelta.com/api/resolve/preview",
+   "example": "curl 'https://fetchdelta.com/api/resolve/preview?url=https%3A%2F%2Fexample.com%2F'",
+   "response_fields": [
+    "title",
+    "previewMarkdown",
+    "fullMarkdownChars",
+    "tablePreview",
+    "sourceSha256"
+   ],
+   "source_url": "https://fetchdelta.com/openapi.json",
+   "checked_at": "2026-12-25"
+  },
+  "unit_price": {
+   "summary": "GET /api/resolve/preview is free. GET /api/resolve costs 0.002 USDC per page and GET /api/diff costs 0.004 USDC per comparison via x402 on Base.",
+   "source_url": "https://fetchdelta.com/manifest",
+   "checked_at": "2026-12-25"
+  },
+  "mcp_config": {
+   "transport": "streamable-http",
+   "url": "https://fetchdelta.com/mcp",
+   "headers": null,
+   "oauth": false,
+   "docs_only": false,
+   "note": "preview_page is free; paid tools require an x402-capable client.",
+   "source_url": "https://fetchdelta.com/docs",
+   "checked_at": "2026-12-25"
+  }
+ },
  "firecrawl": {
   "call": {
    "operation": "scrape a page to markdown",
