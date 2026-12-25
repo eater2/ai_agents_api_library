@@ -2908,6 +2908,98 @@
     }
   },
   {
+    "id": "fetchdelta",
+    "name": "FetchDelta",
+    "category": "web-scraping-browser",
+    "homepage": "https://fetchdelta.com",
+    "docs": "https://fetchdelta.com/docs",
+    "auth": "none",
+    "auth_hint": "Previews and MCP discovery need no key. Paid HTTP results require an x402 v2 PAYMENT-SIGNATURE from a funded Base USDC wallet.",
+    "mcp": {
+      "type": "official",
+      "url": "https://fetchdelta.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://fetchdelta.com/mcp",
+      "tools": [
+        "catalog",
+        "preview_page",
+        "preview_market",
+        "preview_gpu",
+        "preview_weather",
+        "resolve",
+        "diff",
+        "pricing_snapshot",
+        "page_watch_30d",
+        "x402_scout",
+        "x402_market",
+        "weather",
+        "gpu_prices",
+        "gpu_history",
+        "gpu_series",
+        "preview_data_qa",
+        "data_qa",
+        "poll_watch"
+      ],
+      "source_url": "https://fetchdelta.com/docs",
+      "checked_at": "2026-12-25",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": {
+        "transport": "streamable-http",
+        "url": "https://fetchdelta.com/mcp",
+        "headers": null,
+        "oauth": false,
+        "docs_only": false,
+        "note": "preview_page is free; paid tools require an x402-capable client.",
+        "source_url": "https://fetchdelta.com/docs",
+        "checked_at": "2026-12-25"
+      }
+    },
+    "free_tier": "free previews of public pages (Markdown excerpt and table sample); full Markdown and tables cost 0.002 USDC per URL",
+    "sdk": [],
+    "openapi": "https://fetchdelta.com/openapi.json",
+    "llms_txt": "https://fetchdelta.com/llms.txt",
+    "desc_en": "Preview a public page for free, then pay 0.002 USDC for Markdown and HTML tables as JSON or 0.004 USDC for a page diff.",
+    "notes": "Public HTTP(S) pages only. No JavaScript rendering. The first diff sets a shared baseline. An unsigned GET /api/resolve returns a 402 quote, not the full result.",
+    "verified": "2026-12-25",
+    "free_plan": {
+      "kind": "no_key",
+      "requires_card": false,
+      "quota": "Page previews only; full fetches and comparisons are paid",
+      "source_url": "https://fetchdelta.com/pricing",
+      "checked_at": "2026-12-25"
+    },
+    "base_url": "https://fetchdelta.com",
+    "operations": [
+      "web-scraping"
+    ],
+    "no_auth": true,
+    "call": {
+      "operation": "preview the Markdown and tables of a public page without payment",
+      "method": "GET",
+      "url": "https://fetchdelta.com/api/resolve/preview",
+      "example": "curl 'https://fetchdelta.com/api/resolve/preview?url=https%3A%2F%2Fexample.com%2F'",
+      "response_fields": [
+        "title",
+        "previewMarkdown",
+        "fullMarkdownChars",
+        "tablePreview",
+        "sourceSha256"
+      ],
+      "source_url": "https://fetchdelta.com/openapi.json",
+      "checked_at": "2026-12-25"
+    },
+    "unit_price": {
+      "summary": "GET /api/resolve/preview is free. GET /api/resolve costs 0.002 USDC per page and GET /api/diff costs 0.004 USDC per comparison via x402 on Base.",
+      "source_url": "https://fetchdelta.com/manifest",
+      "checked_at": "2026-12-25"
+    },
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": true,
+    "stale": false
+  },
+  {
     "id": "firecrawl",
     "name": "Firecrawl",
     "category": "web-scraping-browser",
@@ -14739,7 +14831,7 @@
     "has_free_tier": false,
     "has_trial": true,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -21408,7 +21500,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "reachable"
@@ -40015,7 +40107,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",

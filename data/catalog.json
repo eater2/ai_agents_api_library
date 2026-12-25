@@ -1176,6 +1176,62 @@
     ]
   },
   {
+    "id": "fetchdelta",
+    "name": "FetchDelta",
+    "category": "web-scraping-browser",
+    "homepage": "https://fetchdelta.com",
+    "docs": "https://fetchdelta.com/docs",
+    "auth": "none",
+    "auth_hint": "Previews and MCP discovery need no key. Paid HTTP results require an x402 v2 PAYMENT-SIGNATURE from a funded Base USDC wallet.",
+    "mcp": {
+      "type": "official",
+      "url": "https://fetchdelta.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://fetchdelta.com/mcp",
+      "tools": [
+        "catalog",
+        "preview_page",
+        "preview_market",
+        "preview_gpu",
+        "preview_weather",
+        "resolve",
+        "diff",
+        "pricing_snapshot",
+        "page_watch_30d",
+        "x402_scout",
+        "x402_market",
+        "weather",
+        "gpu_prices",
+        "gpu_history",
+        "gpu_series",
+        "preview_data_qa",
+        "data_qa",
+        "poll_watch"
+      ],
+      "source_url": "https://fetchdelta.com/docs",
+      "checked_at": "2026-12-25"
+    },
+    "free_tier": "free previews of public pages (Markdown excerpt and table sample); full Markdown and tables cost 0.002 USDC per URL",
+    "sdk": [],
+    "openapi": "https://fetchdelta.com/openapi.json",
+    "llms_txt": "https://fetchdelta.com/llms.txt",
+    "desc_en": "Preview a public page for free, then pay 0.002 USDC for Markdown and HTML tables as JSON or 0.004 USDC for a page diff.",
+    "desc_pl": "Agent może bezpłatnie pobrać podgląd publicznej strony, a następnie zapłacić 0,002 USDC za tekst w formacie Markdown i tabele HTML w formacie JSON lub 0,004 USDC za porównanie wersji strony.",
+    "notes": "Public HTTP(S) pages only. No JavaScript rendering. The first diff sets a shared baseline. An unsigned GET /api/resolve returns a 402 quote, not the full result.",
+    "verified": "2026-12-25",
+    "free_plan": {
+      "kind": "no_key",
+      "requires_card": false,
+      "quota": "Page previews only; full fetches and comparisons are paid",
+      "source_url": "https://fetchdelta.com/pricing",
+      "checked_at": "2026-12-25"
+    },
+    "base_url": "https://fetchdelta.com",
+    "operations": [
+      "web-scraping"
+    ]
+  },
+  {
     "id": "firecrawl",
     "name": "Firecrawl",
     "category": "web-scraping-browser",
