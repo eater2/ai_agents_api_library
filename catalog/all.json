@@ -3548,7 +3548,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -6452,7 +6452,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": true,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -6872,7 +6872,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": true,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -14635,7 +14635,7 @@
     "has_free_tier": false,
     "has_trial": true,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok"
@@ -14739,7 +14739,7 @@
     "has_free_tier": false,
     "has_trial": true,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -15277,7 +15277,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -21408,7 +21408,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "reachable"
@@ -33388,7 +33388,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -36614,7 +36614,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -39163,7 +39163,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -40015,7 +40015,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -43006,7 +43006,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": true,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -46382,7 +46382,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "reachable",
@@ -47388,7 +47388,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": true,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -47947,7 +47947,7 @@
     "has_free_tier": true,
     "has_trial": false,
     "no_card": false,
-    "stale": false,
+    "stale": true,
     "link_check": {
       "checked_at": "2026-12-21",
       "docs": "ok",
@@ -51527,6 +51527,42 @@
         }
       }
     }
+  },
+  {
+    "id": "vooqi",
+    "name": "Vooqi API",
+    "category": "model-inference",
+    "homepage": "https://vooqi.xyz/",
+    "docs": "https://vooqi.xyz/docs/guide.md",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <VOOQI_API_KEY> for OpenAI-compatible endpoints; x-api-key for Claude Messages and x-goog-api-key for Gemini, using a key for the appropriate model group.",
+    "mcp": {
+      "type": "none",
+      "url": null,
+      "domain_verified": null,
+      "kind": "none",
+      "config": null
+    },
+    "free_tier": "Paid only; prepaid usage. Public documentation does not specify a free tier.",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Lets an agent generate text and images through OpenAI-compatible and native Claude/Gemini APIs with keys assigned to model groups.",
+    "notes": "Each API key is bound to one group; available models, supported interfaces, prices and limits depend on the group. The documented billing flow uses prepaid cards redeemed for account balance. No public MCP endpoint or Vooqi-specific SDK was confirmed.",
+    "verified": "2026-12-25",
+    "base_url": "https://vooqi.xyz/v1",
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <VOOQI_API_KEY>",
+      "source_url": "https://vooqi.xyz/docs/guide.md",
+      "checked_at": "2026-12-25"
+    },
+    "no_auth": false,
+    "has_free_tier": false,
+    "has_trial": false,
+    "no_card": false,
+    "stale": false
   },
   {
     "id": "voyage-ai-embeddings-rerank",

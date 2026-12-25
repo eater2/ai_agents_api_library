@@ -20549,6 +20549,35 @@
     }
   },
   {
+    "id": "vooqi",
+    "name": "Vooqi API",
+    "category": "model-inference",
+    "homepage": "https://vooqi.xyz/",
+    "docs": "https://vooqi.xyz/docs/guide.md",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <VOOQI_API_KEY> for OpenAI-compatible endpoints; x-api-key for Claude Messages and x-goog-api-key for Gemini, using a key for the appropriate model group.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "Paid only; prepaid usage. Public documentation does not specify a free tier.",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "Lets an agent generate text and images through OpenAI-compatible and native Claude/Gemini APIs with keys assigned to model groups.",
+    "desc_pl": "Pozwala agentowi generować tekst i obrazy przez API zgodne z OpenAI oraz natywne API Claude i Gemini, przy użyciu kluczy przypisanych do grup modeli.",
+    "notes": "Each API key is bound to one group; available models, supported interfaces, prices and limits depend on the group. The documented billing flow uses prepaid cards redeemed for account balance. No public MCP endpoint or Vooqi-specific SDK was confirmed.",
+    "verified": "2026-12-25",
+    "base_url": "https://vooqi.xyz/v1",
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <VOOQI_API_KEY>",
+      "source_url": "https://vooqi.xyz/docs/guide.md",
+      "checked_at": "2026-12-25"
+    }
+  },
+  {
     "id": "voyage-ai-embeddings-rerank",
     "name": "Voyage AI (embeddings/rerank)",
     "category": "model-inference",
@@ -20659,35 +20688,6 @@
       "value": true,
       "how": "Batch API: create batch, add requests, poll batch status until num_pending is 0",
       "source_url": "https://docs.x.ai/developers/advanced-api-usage/batch-api"
-    }
-  },
-  {
-    "id": "vooqi",
-    "name": "Vooqi API",
-    "category": "model-inference",
-    "homepage": "https://vooqi.xyz/",
-    "docs": "https://vooqi.xyz/docs/guide.md",
-    "auth": "api_key",
-    "auth_hint": "Authorization: Bearer <VOOQI_API_KEY> for OpenAI-compatible endpoints; x-api-key for Claude Messages and x-goog-api-key for Gemini, using a key for the appropriate model group.",
-    "mcp": {
-      "type": "none",
-      "url": null
-    },
-    "free_tier": "Paid prepaid usage; public documentation does not specify a free tier.",
-    "sdk": [],
-    "openapi": null,
-    "llms_txt": null,
-    "desc_en": "Lets an agent generate text and images through OpenAI-compatible and native Claude/Gemini APIs with keys assigned to model groups.",
-    "desc_pl": "Pozwala agentowi generować tekst i obrazy przez API zgodne z OpenAI oraz natywne API Claude i Gemini, przy użyciu kluczy przypisanych do grup modeli.",
-    "notes": "Each API key is bound to one group; available models, supported interfaces, prices and limits depend on the group. The documented billing flow uses prepaid cards redeemed for account balance. No public MCP endpoint or Vooqi-specific SDK was confirmed.",
-    "verified": "2026-12-22",
-    "base_url": "https://vooqi.xyz/v1",
-    "auth_scheme": {
-      "type": "http",
-      "scheme": "bearer",
-      "format": "Authorization: Bearer <VOOQI_API_KEY>",
-      "source_url": "https://vooqi.xyz/docs/guide.md",
-      "checked_at": "2026-12-22"
     }
   }
 ]
