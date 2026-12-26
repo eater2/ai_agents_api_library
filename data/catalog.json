@@ -10184,6 +10184,43 @@
     }
   },
   {
+    "id": "tinyworks",
+    "name": "Tinyworks",
+    "category": "cloud-hosting",
+    "homepage": "https://tinyworks.io",
+    "docs": "https://tinyworks.io/mcp/",
+    "auth": "oauth2",
+    "auth_hint": "OAuth 2.1 with PKCE over Streamable HTTP, no API key; the owner signs in once and chooses whether the connection may publish",
+    "mcp": {
+      "type": "official",
+      "url": "https://app.tinyworks.io/api/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://app.tinyworks.io/api/mcp",
+      "tools": [
+        "publish_files",
+        "create_site",
+        "deploy_files",
+        "publish_site",
+        "list_sites",
+        "get_site",
+        "read_file",
+        "upload_media",
+        "configure_form"
+      ],
+      "covers_full_api": null,
+      "source_url": "https://tinyworks.io/mcp/",
+      "checked_at": "2026-12-24"
+    },
+    "free_tier": "free: one website up to 5 MB, no end date, no card, with a small badge, not listed by search engines; Hobby $9/mo",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://tinyworks.io/llms.txt",
+    "desc_en": "Lets an agent put an HTML or React website online and get its link, publish new versions at the same address, and add contact forms, images and PDF files.",
+    "desc_pl": "Pozwala agentowi opublikować stronę HTML lub React i otrzymać link, wgrywać nowe wersje pod tym samym adresem oraz dodawać formularze kontaktowe, obrazy i pliki PDF.",
+    "notes": "An agent can publish only when the owner allows it on the approval screen. A connection ends after 90 days without use.",
+    "verified": "2026-12-24"
+  },
+  {
     "id": "easypanel",
     "name": "Easypanel",
     "category": "cloud-hosting",
