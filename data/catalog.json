@@ -19927,6 +19927,39 @@
     ]
   },
   {
+    "id": "fruit-ai-relay",
+    "name": "Fruit AI Relay",
+    "category": "model-inference",
+    "homepage": "https://www.cscxigua.com/",
+    "docs": "https://www.cscxigua.com/en/",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <CSCXIGUA_API_KEY> for OpenAI-compatible clients; ANTHROPIC_AUTH_TOKEN=<key> for Claude Code and other Anthropic-compatible clients.",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "freemium: paid models are billed per token from a prepaid USD balance; a separate C group is mostly free models (plus some pay-as-you-go models) and free models do not deduct the USD balance (some free models have site-wide shared daily limits such as 100-500 requests per 24h, others have no published cap). New accounts receive no signup credit; previously granted trial credit remains usable on all models on sale. Top-ups: USD 1 / 5 / 10 / 20 / 50 (CNY 6.8 / 34 / 68 / 136 / 340) paid online with Alipay in the workbench; the credit is added to the USD balance automatically after payment. Balance does not expire.",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "C group: mostly free models (plus some pay-as-you-go models); free models do not deduct the USD balance. Some free models have site-wide shared daily limits (100-500 requests per 24h depending on the model), others have no published cap.",
+      "period": "day",
+      "source_url": "https://www.cscxigua.com/hub-api/catalog",
+      "checked_at": "2026-12-26"
+    },
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://www.cscxigua.com/llms.txt",
+    "desc_en": "Lets an agent send chat completion requests to Claude, GPT, Gemini and DeepSeek models with one API key through an OpenAI-compatible or an Anthropic-compatible endpoint, billed per token from a prepaid USD balance.",
+    "desc_pl": "Pozwala agentowi wysyłać zapytania o uzupełnienie czatu do modeli Claude, GPT, Gemini i DeepSeek przez jeden klucz API, korzystając z punktu końcowego zgodnego z OpenAI lub z Anthropic, z rozliczeniem za token z przedpłaconego salda USD.",
+    "notes": "OpenAI-compatible base URL https://api.cscxigua.com/v1 (chat path /v1/chat/completions); Anthropic-compatible base URL https://api.cscxigua.com (path /v1/messages). For Claude Code set ANTHROPIC_BASE_URL to the host without /v1 and ANTHROPIC_AUTH_TOKEN to the key. New accounts receive no signup credit. Paid models are billed per token from a prepaid USD balance, and a zero-balance account gets HTTP 403 INSUFFICIENT_BALANCE on paid models until topped up. A separate C group is mostly free models (plus some pay-as-you-go models); free models do not deduct the USD balance. Top-up: USD 1 / 5 / 10 / 20 / 50 tiers (CNY 6.8 / 34 / 68 / 136 / 340), paid online with Alipay in the workbench; the credit is added to the USD balance automatically after payment (if an order shows 已发卡，待充入, open API 订单 and click 充入余额). Balance does not expire. One store account per public IP address. The dashboard, order flow and guides are in Chinese; the linked English page is the operator's own summary and still carries older wording dated 2026-12-15. No official SDK; existing OpenAI and Anthropic SDKs work. Prices are per million input and output tokens in USD.",
+    "verified": "2026-12-26",
+    "operations": [
+      "llm-inference"
+    ],
+    "base_url": "https://api.cscxigua.com/v1"
+  },
+  {
     "id": "google-gemini-api",
     "name": "Google Gemini API",
     "category": "model-inference",
