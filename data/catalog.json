@@ -17551,10 +17551,17 @@
       "tools": [
         "bitpont_searchTools",
         "bitpont_getTool",
-        "bitpont_callTool"
+        "bitpont_callTool",
+        "bitpont_networks",
+        "bitpont_earnOfferingSearch",
+        "bitpont_checkInputs",
+        "bitpont_swapQuote",
+        "bitpont_bridgeQuote",
+        "bitpont_executionPreflight",
+        "bitpont_executionLookup"
       ],
       "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-27"
     },
     "free_tier": "Free public reads, 30 request units per minute per IP by default, subject to shared limits.",
     "sdk": [
@@ -17562,28 +17569,28 @@
     ],
     "openapi": "https://www.bitpont.com/assets/docs/bitpont-openapi.json",
     "llms_txt": "https://www.bitpont.com/llms.txt",
-    "desc_en": "Look up token contract addresses and decimals by network or list GMX markets and their underlying assets on Arbitrum.",
-    "desc_pl": "Agent może sprawdzić adresy kontraktów i liczbę miejsc po przecinku dla tokenów w wybranej sieci lub pobrać listę rynków GMX i ich aktywów bazowych w sieci Arbitrum.",
-    "notes": "Bridge token lists may be incomplete when state is partial. Trading requires separate wallet authorization.",
-    "verified": "2026-12-26",
+    "desc_en": "Check token addresses by network, look up GMX markets on Arbitrum and request indicative swap and bridge quotes via MCP.",
+    "desc_pl": "Agent może sprawdzić adresy tokenów w wybranej sieci, pobrać rynki GMX na Arbitrum i uzyskać orientacyjne wyceny wymiany tokenów oraz transferu między sieciami przez MCP.",
+    "notes": "Bridge token lists may be partial. Check quote expiry, included fees and separate source costs. Execution requires separate wallet authorization.",
+    "verified": "2026-12-27",
     "free_plan": {
       "kind": "no_key",
       "requires_card": false,
       "quota": "30 request units per minute per IP by default, subject to shared limits",
       "period": null,
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-27"
     },
     "auth_scheme": {
       "type": "none",
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-27"
     },
     "base_url": "https://www.bitpont.com/api/v1",
     "rate_limits": {
       "summary": "30 request units per minute per IP by default, subject to shared limits",
       "source_url": "https://www.bitpont.com/developers/free-access/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-27"
     }
   },
   {
