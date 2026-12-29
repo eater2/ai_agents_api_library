@@ -2760,6 +2760,28 @@
     ]
   },
   {
+    "id": "korea-public-events",
+    "name": "Korea Public Events",
+    "category": "knowledge-research",
+    "homepage": "https://maldives7700-commits.github.io/",
+    "docs": "https://maldives7700-commits.github.io/llms.txt",
+    "auth": "none",
+    "auth_hint": "no auth",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "free, no key: static JSON on GitHub Pages, no account or signup",
+    "sdk": [],
+    "openapi": "https://maldives7700-commits.github.io/openapi.json",
+    "llms_txt": "https://maldives7700-commits.github.io/llms.txt",
+    "desc_en": "Lets an agent read a daily-updated list of Korean public institution giveaway events with deadlines, verified answers and official links, plus practical guides and holiday dates, through a keyless JSON API.",
+    "desc_pl": "Pozwala agentowi czytać codziennie aktualizowaną listę południowokoreańskich wydarzeń publicznych instytucji z nagrodami, wraz z terminami, sprawdzonymi odpowiedziami i oficjalnymi linkami, a także poradniki i daty świąt, przez bezkluczowe API JSON.",
+    "notes": "Static JSON hosted on GitHub Pages, refreshed daily (KST); content is Korean-language. 9 GET endpoints under https://maldives7700-commits.github.io/api/v1/ (index, events, events-closing-7d, events-login-free, guides, events-answers, guides-en, guides-life, holidays-2026-2027); CORS *.",
+    "verified": "2026-12-29",
+    "base_url": "https://maldives7700-commits.github.io/api/v1"
+  },
+  {
     "id": "nytimes",
     "name": "New York Times APIs",
     "category": "knowledge-research",
