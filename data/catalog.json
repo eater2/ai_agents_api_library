@@ -20660,5 +20660,30 @@
       "how": "Batch API: create batch, add requests, poll batch status until num_pending is 0",
       "source_url": "https://docs.x.ai/developers/advanced-api-usage/batch-api"
     }
+  },
+  {
+    "id": "zipline",
+    "name": "Zipline",
+    "category": "developer-devops",
+    "homepage": "https://zipline.fast",
+    "docs": "https://zipline.fast/docs/mcp",
+    "auth": "oauth2",
+    "auth_hint": "OAuth 2 sign-in with GitHub in the browser (authorization code with PKCE); the MCP client registers itself and then sends Authorization: Bearer <token>. There is no API key.",
+    "mcp": {
+      "type": "official",
+      "url": "https://zipline.fast/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://zipline.fast/mcp",
+      "source_url": "https://zipline.fast/docs/mcp",
+      "checked_at": "2026-12-28"
+    },
+    "free_tier": "free tier: 12,000 vCPU-minutes every month, no card required; then $0.001 per vCPU-minute",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://zipline.fast/llms.txt",
+    "desc_en": "An agent can list GitHub Actions runs on Zipline's hosted runners, read job logs, rerun or cancel jobs, and check costs and caches.",
+    "desc_pl": "Agent może przeglądać uruchomienia GitHub Actions na hostowanych runnerach Zipline, czytać logi zadań, ponawiać lub anulować zadania oraz sprawdzać koszty i cache.",
+    "notes": "MCP only, no public REST API. Access lasts 30 days, then the user approves the agent again. By default an agent may read logs, rerun jobs, cancel runs and delete caches and disks; the user turns on anything else in the app. Runners are Linux x86-64 only.",
+    "verified": "2026-12-28"
   }
 ]
