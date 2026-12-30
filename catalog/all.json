@@ -38695,6 +38695,37 @@
     }
   },
   {
+    "id": "leadsets",
+    "name": "Leadsets",
+    "category": "crm-support-marketing",
+    "homepage": "https://www.leadsets.ai",
+    "docs": "https://www.leadsets.ai/docs",
+    "auth": "api_key+oauth2",
+    "auth_hint": "Authorization: Bearer <LEADSETS_API_KEY>",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.leadsets.ai",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": null
+    },
+    "free_tier": "trial: 1,000 free enrichments plus 100 free search records, no card (one-time allowance); paid plans from $29/month",
+    "sdk": [
+      "python",
+      "typescript"
+    ],
+    "openapi": "https://www.leadsets.ai/openapi.json",
+    "llms_txt": "https://www.leadsets.ai/llms.txt",
+    "desc_en": "Search and enrich B2B people and companies, and verify work email addresses.",
+    "notes": "Requires a Leadsets account. Website scraping is not included in the free plan.",
+    "verified": "2026-12-30",
+    "no_auth": false,
+    "has_free_tier": false,
+    "has_trial": true,
+    "no_card": false,
+    "stale": false
+  },
+  {
     "id": "mailchimp-marketing-api",
     "name": "Mailchimp Marketing API",
     "category": "crm-support-marketing",
