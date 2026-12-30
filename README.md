@@ -668,6 +668,7 @@ Other machine-readable sources agents can use to discover tools:
 - [llms.txt convention / directory](https://llmstxt.org) — An open convention for a root-level llms.txt file giving agents a concise Markdown map of a site's key content; a community directory indexes published files, though it exposes no JSON API. — machine-readable: <https://directory.llmstxt.cloud>
 - [Postman API Network](https://www.postman.com/explore) — The largest network of public API collections shared on Postman, browsable on the web but with no documented public API for programmatic discovery.
 - [RapidAPI Hub (Nokia API Hub)](https://rapidapi.com) — A large third-party API marketplace with growing MCP support for agents, but with no public, unauthenticated catalog endpoint for bulk discovery.
+- [Agent Parts](https://agentparts.dev/data/) — An agent can query the keyless REST API for MCP servers that document OAuth and a read-only option on the same connection, then inspect the linked sources. — machine-readable: <https://agentparts.dev/api/v1/tools>
 
 ## Contributing
 
