@@ -3367,6 +3367,52 @@
     ]
   },
   {
+    "id": "api4ai-background-removal",
+    "name": "API4AI Background Removal API",
+    "category": "image-generation",
+    "homepage": "https://api4.ai/apis/bg-removal",
+    "docs": "https://static.api4.ai/docs/bg-removal.md",
+    "auth": "api_key",
+    "auth_hint": "X-API-KEY: <API4AI_KEY> header",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "trial: $5 free credit on sign-up (about 1,000 images), no card; then pay-as-you-go from $0.005 per image, no subscription",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://api4.ai/llms.txt",
+    "desc_en": "Remove the background from any photo, with dedicated endpoints for people and cars, via REST and get a transparent PNG, a mask, the subject on a solid color, or the subject on your own background image.",
+    "desc_pl": "Usuwaj tło z dowolnych zdjęć (osobne endpointy dla ludzi i samochodów) przez REST i otrzymuj przezroczysty PNG, maskę albo obiekt na jednolitym kolorowym tle lub na własnym obrazie tła.",
+    "notes": "Synchronous: the cut-out comes back as a base64 PNG inside the JSON (results[].entities[] with kind 'image'). Input: JPEG or PNG, under 16 MB, at most 4096x4096. An image that can't be processed still returns HTTP 200, with results[].status.code 'failure' and the reason in status.message. Prices per image: $0.005 general (POST https://api4ai.cloud/img-bg-removal/v1/results), $0.015 people (.../v1/people/results), $0.03 cars (.../v1/cars/results). A remove.bg-compatible endpoint takes remove.bg's paths and almost all of its parameters under https://api4ai.cloud/img-bg-removal/v1/rbg (e.g. POST .../rbg/v1.0/removebg; type=person or type=car for people and cars) and returns the image itself; for most code only the URL and the key change. Not supported there: shadow_type=3D, OAuth, rate-limit headers and 429 responses; results larger than 4096x4096 are scaled down.",
+    "verified": "2026-12-17",
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "X-API-KEY",
+      "format": "X-API-KEY: <API4AI_KEY>",
+      "source_url": "https://static.api4.ai/docs/bg-removal.md",
+      "checked_at": "2026-12-17"
+    },
+    "base_url": "https://api4ai.cloud/img-bg-removal/v1",
+    "async_jobs": {
+      "value": false,
+      "how": "synchronous; the response JSON carries the result image as base64 PNG",
+      "source_url": "https://static.api4.ai/docs/bg-removal.md"
+    },
+    "free_plan": {
+      "kind": "trial",
+      "requires_card": false,
+      "quota": "$5 credit (about 1,000 images)",
+      "period": "one_time",
+      "source_url": "https://api4.ai/apis/bg-removal",
+      "checked_at": "2026-12-17"
+    },
+    "operations": [
+      "background-removal"
+    ]
+  },
+  {
     "id": "black-forest-labs-flux-api",
     "name": "Black Forest Labs FLUX API",
     "category": "image-generation",
