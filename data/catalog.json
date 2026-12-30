@@ -1209,7 +1209,7 @@
         "poll_watch"
       ],
       "source_url": "https://fetchdelta.com/docs",
-      "checked_at": "2026-12-25"
+      "checked_at": "2026-12-30"
     },
     "free_tier": "free previews of public pages (Markdown excerpt and table sample); full Markdown and tables cost 0.002 USDC per URL",
     "sdk": [],
@@ -1218,13 +1218,13 @@
     "desc_en": "Preview a public page for free, then pay 0.002 USDC for Markdown and HTML tables as JSON or 0.004 USDC for a page diff.",
     "desc_pl": "Agent może bezpłatnie pobrać podgląd publicznej strony, a następnie zapłacić 0,002 USDC za tekst w formacie Markdown i tabele HTML w formacie JSON lub 0,004 USDC za porównanie wersji strony.",
     "notes": "Public HTTP(S) pages only. No JavaScript rendering. The first diff sets a shared baseline. An unsigned GET /api/resolve returns a 402 quote, not the full result.",
-    "verified": "2026-12-25",
+    "verified": "2026-12-30",
     "free_plan": {
       "kind": "no_key",
       "requires_card": false,
       "quota": "Page previews only; full fetches and comparisons are paid",
       "source_url": "https://fetchdelta.com/pricing",
-      "checked_at": "2026-12-25"
+      "checked_at": "2026-12-30"
     },
     "base_url": "https://fetchdelta.com",
     "operations": [

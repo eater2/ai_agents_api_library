@@ -2150,12 +2150,12 @@
     "sourceSha256"
    ],
    "source_url": "https://fetchdelta.com/openapi.json",
-   "checked_at": "2026-12-25"
+   "checked_at": "2026-12-30"
   },
   "unit_price": {
    "summary": "GET /api/resolve/preview is free. GET /api/resolve costs 0.002 USDC per page and GET /api/diff costs 0.004 USDC per comparison via x402 on Base.",
    "source_url": "https://fetchdelta.com/manifest",
-   "checked_at": "2026-12-25"
+   "checked_at": "2026-12-30"
   },
   "mcp_config": {
    "transport": "streamable-http",
@@ -2165,7 +2165,7 @@
    "docs_only": false,
    "note": "preview_page is free; paid tools require an x402-capable client.",
    "source_url": "https://fetchdelta.com/docs",
-   "checked_at": "2026-12-25"
+   "checked_at": "2026-12-30"
   }
  },
  "firecrawl": {
