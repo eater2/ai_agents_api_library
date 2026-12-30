@@ -40729,6 +40729,55 @@
     }
   },
   {
+    "id": "zumpo",
+    "name": "Zumpo",
+    "category": "social-media",
+    "homepage": "https://zumpo.io",
+    "docs": "https://docs.zumpo.io",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <API_KEY> for REST. The hosted MCP server uses OAuth 2.1.",
+    "mcp": {
+      "type": "official",
+      "url": "https://api.zumpo.io/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://api.zumpo.io/mcp",
+      "covers_full_api": false,
+      "source_url": "https://docs.zumpo.io/mcp-server",
+      "checked_at": "2026-12-30",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": null
+    },
+    "free_tier": "Free tier: first two connected accounts. Live publishing to X is billed separately.",
+    "sdk": [
+      "typescript",
+      "python",
+      "go"
+    ],
+    "openapi": "https://zumpo.io/openapi.json",
+    "llms_txt": "https://docs.zumpo.io/llms.txt",
+    "desc_en": "An agent can list scheduled posts and retrieve engagement metrics for connected social accounts.",
+    "notes": "Read operations can run after setup. Posting through MCP requires approval in the browser. Check platform availability at https://api.zumpo.io/v1/status.",
+    "verified": "2026-12-30",
+    "free_plan": {
+      "kind": "free_tier",
+      "source_url": "https://zumpo.io/pricing",
+      "checked_at": "2026-12-30"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <API_KEY>",
+      "source_url": "https://docs.zumpo.io/authentication",
+      "checked_at": "2026-12-30"
+    },
+    "no_auth": false,
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": false,
+    "stale": false
+  },
+  {
     "id": "esri-arcgis-location-platform",
     "name": "Esri ArcGIS Location Platform",
     "category": "maps-geo-weather",
