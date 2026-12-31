@@ -8656,30 +8656,32 @@
       "remote_url": "https://agent-exec.448c.org/mcp",
       "repo": null,
       "tools": [
-        "execute",
-        "storage_buy",
         "attest_create",
-        "create_inbox",
-        "dns_rent",
-        "watch_register",
-        "pay_send",
-        "rpc_call",
         "check_counterparty",
+        "create_inbox",
+        "crosscheck_claim",
+        "dns_rent",
+        "execute",
         "flights_lookup",
-        "relay_usdc"
+        "pay_send",
+        "relay_usdc",
+        "rpc_call",
+        "storage_buy",
+        "translate_text",
+        "watch_register"
       ],
       "covers_full_api": true,
       "source_url": "https://agent-exec.448c.org/mcp",
-      "checked_at": "2026-12-16"
+      "checked_at": "2026-12-31"
     },
     "free_tier": "free: one real sandboxed /execute/free run per wallet per day, plus the directory, discovery files and offline x402 verification are free; further sandboxed code execution, storage and other utilities are pay-per-call via x402",
     "sdk": [],
     "openapi": "https://agent-exec.448c.org/openapi.json",
     "llms_txt": "https://agent-exec.448c.org/llms.txt",
-    "desc_en": "Lets an agent run sandboxed Python or Node code, store objects, watch URLs, get signed attestations, and rent disposable email/DNS, paying per call in USDC over x402 with no account or API key.",
-    "desc_pl": "Umożliwia agentowi uruchamianie kodu Python/Node w sandboxie, przechowywanie danych, monitorowanie URL-i, uzyskiwanie podpisanych atestacji oraz wynajem jednorazowego e-maila/DNS, płacąc za każde wywołanie w USDC przez x402, bez konta i klucza API.",
+    "desc_en": "Lets an agent run sandboxed Python or Node code, store objects, watch URLs, get signed attestations, translate text, cross-check a claim against independent models, and rent disposable email/DNS, paying per call in USDC over x402 with no account or API key.",
+    "desc_pl": "Umożliwia agentowi uruchamianie kodu Python/Node w sandboxie, przechowywanie danych, monitorowanie URL-i, uzyskiwanie podpisanych atestacji, tłumaczenie tekstu, sprawdzanie twierdzenia wobec niezależnych modeli oraz wynajem jednorazowego e-maila/DNS, płacąc za każde wywołanie w USDC przez x402, bez konta i klucza API.",
     "notes": "Paid calls need a wallet holding USDC on Base or Solana (the one human setup step). Some MCP tools, including pay_send and relay_usdc, move funds: confirm with the user before calling them.",
-    "verified": "2026-12-16"
+    "verified": "2026-12-31"
   },
   {
     "id": "cloudflare-sandbox-sdk",
