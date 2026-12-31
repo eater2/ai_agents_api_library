@@ -10360,6 +10360,38 @@
     ]
   },
   {
+    "id": "gpyou",
+    "name": "GPYou",
+    "category": "cloud-hosting",
+    "homepage": "https://gpyou.ai",
+    "docs": "https://gpyou.ai/mcp",
+    "auth": "none",
+    "auth_hint": "The public GPU availability API and read-only MCP tools require no account or key. Paid workloads require separate authorization.",
+    "mcp": {
+      "type": "official",
+      "url": "https://app.gpyou.ai/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://app.gpyou.ai/mcp",
+      "tools": [
+        "find_gpus",
+        "find_prices",
+        "price_changes",
+        "list_services"
+      ],
+      "covers_full_api": false,
+      "source_url": "https://gpyou.ai/mcp",
+      "checked_at": "2026-12-28"
+    },
+    "free_tier": "free public GPU inventory, pricing and daily price changes. GPU rentals use prepaid credit.",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": null,
+    "desc_en": "An agent can filter available GPUs by model and region, compare hourly machine prices and check daily price changes through the public HTTP API or MCP.",
+    "desc_pl": "Agent może filtrować dostępne procesory graficzne według modelu i regionu, porównywać godzinowe ceny maszyn i sprawdzać dzienne zmiany cen przez publiczne API HTTP lub MCP.",
+    "notes": "In GET /v1/public/gpus, customer_hourly_micro_usd is the price for the whole machine in millionths of a US dollar per hour. Offers in other_clouds are rented directly from those providers.",
+    "verified": "2026-12-28"
+  },
+  {
     "id": "mux-video-api",
     "name": "Mux Video API",
     "category": "cloud-hosting",
