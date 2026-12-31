@@ -1,5 +1,47 @@
 [
   {
+    "id": "outrun",
+    "name": "Outrun",
+    "category": "model-inference",
+    "homepage": "https://outrun.to/",
+    "docs": "https://outrun.to/docs/api",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <OUTRUN_API_KEY> (OpenAI-compatible endpoints)",
+    "mcp": {
+      "type": "none",
+      "url": null
+    },
+    "free_tier": "trial: $0.10 one-time credit for eligible new accounts; usage-based thereafter, top-ups from $5",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://outrun.to/llms.txt",
+    "desc_en": "Run text inference and generate images, video and speech with models from multiple providers using one prepaid API key.",
+    "desc_pl": "Uruchamiaj wnioskowanie tekstowe oraz generuj obrazy, wideo i mowę przy użyciu modeli wielu dostawców i jednego przedpłaconego klucza API.",
+    "notes": "OpenAI-compatible base URL ends in /v1; Anthropic Messages uses the bare host and Gemini native uses /v1/gemini-cli. No MCP endpoint or vendor-specific SDK verified in the public docs.",
+    "verified": "2026-12-28",
+    "free_plan": {
+      "kind": "trial",
+      "quota": "$0.10 one-time credit for eligible new accounts",
+      "period": "one_time",
+      "source_url": "https://outrun.to/key",
+      "checked_at": "2026-12-28"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer <OUTRUN_API_KEY>",
+      "source_url": "https://outrun.to/docs/api",
+      "checked_at": "2026-12-28"
+    },
+    "base_url": "https://api.outrun.to/v1",
+    "operations": [
+      "llm-inference",
+      "text-to-image",
+      "text-to-video",
+      "text-to-speech"
+    ]
+  },
+  {
     "id": "agentseo",
     "name": "AgentSEO",
     "category": "web-search",
