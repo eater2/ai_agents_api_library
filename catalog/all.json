@@ -43794,6 +43794,102 @@
     }
   },
   {
+    "id": "bitpont",
+    "operations": [
+      "crypto-market-data"
+    ],
+    "name": "Bitpont",
+    "category": "finance-payments",
+    "homepage": "https://www.bitpont.com/",
+    "docs": "https://www.bitpont.com/developers/api-reference/",
+    "auth": "none",
+    "auth_hint": "No key or wallet required for public market data, token lookups or MCP discovery.",
+    "mcp": {
+      "type": "official",
+      "url": "https://www.bitpont.com/api/v1/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://www.bitpont.com/api/v1/mcp",
+      "tools": [
+        "bitpont_discoverTools",
+        "bitpont_getToolSchema",
+        "bitpont_getToolSchemas",
+        "bitpont_listCapabilities",
+        "bitpont_resolveIntent",
+        "bitpont_getWorkflow",
+        "bitpont_validateArguments",
+        "bitpont_callTool",
+        "bitpont_simulateTool",
+        "bitpont_getToolPermissions",
+        "bitpont_getToolExamples",
+        "bitpont_getToolStatus",
+        "bitpont_compareSwapRoutes",
+        "bitpont_checkPlan",
+        "bitpont_resumeExecution"
+      ],
+      "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "checked_at": "2027-01-01",
+      "domain_verified": true,
+      "kind": "vendor-hosted",
+      "config": {
+        "transport": "streamable-http",
+        "url": "https://www.bitpont.com/api/v1/mcp",
+        "headers": null,
+        "oauth": false,
+        "docs_only": false,
+        "source_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+        "checked_at": "2027-01-01"
+      }
+    },
+    "free_tier": "Free public reads, 30 request units per minute per IP by default, subject to shared limits.",
+    "sdk": [
+      "javascript"
+    ],
+    "openapi": "https://www.bitpont.com/assets/docs/bitpont-openapi.json",
+    "llms_txt": "https://www.bitpont.com/llms.txt",
+    "desc_en": "Check token addresses by network, look up GMX markets on Arbitrum and request indicative swap and bridge quotes via MCP.",
+    "notes": "The main MCP lists discovery and dispatch tools. Use ?catalog=full for named operations. Check state and data.isPartial on bridge token reads. Check fees and expiry on quotes. Execution requires separate wallet authorization.",
+    "verified": "2027-01-01",
+    "free_plan": {
+      "kind": "no_key",
+      "requires_card": false,
+      "quota": "30 request units per minute per IP by default, subject to shared limits",
+      "period": null,
+      "source_url": "https://www.bitpont.com/developers/free-access/",
+      "checked_at": "2027-01-01"
+    },
+    "auth_scheme": {
+      "type": "none",
+      "source_url": "https://www.bitpont.com/developers/free-access/",
+      "checked_at": "2027-01-01"
+    },
+    "base_url": "https://www.bitpont.com/api/v1",
+    "rate_limits": {
+      "summary": "30 request units per minute per IP by default, subject to shared limits",
+      "source_url": "https://www.bitpont.com/developers/free-access/",
+      "checked_at": "2027-01-01"
+    },
+    "no_auth": true,
+    "call": {
+      "operation": "Read GMX crypto market data on Arbitrum, including market and index token addresses",
+      "method": "GET",
+      "url": "https://www.bitpont.com/api/v1/read/gmx.markets",
+      "example": "curl -sS https://www.bitpont.com/api/v1/read/gmx.markets",
+      "response_fields": [
+        "state",
+        "data.network",
+        "data.markets[].symbol",
+        "data.markets[].address",
+        "data.markets[].index"
+      ],
+      "source_url": "https://www.bitpont.com/assets/docs/bitpont-openapi.json",
+      "checked_at": "2027-01-01"
+    },
+    "has_free_tier": true,
+    "has_trial": false,
+    "no_card": true,
+    "stale": false
+  },
+  {
     "id": "coinbase-cdp-x402",
     "name": "Coinbase (CDP / x402)",
     "category": "finance-payments",
