@@ -3116,6 +3116,31 @@
     }
   },
   {
+    "id": "thejobsapi",
+    "name": "The Jobs API",
+    "category": "knowledge-research",
+    "homepage": "https://thejobsapi.com",
+    "docs": "https://thejobsapi.com/docs/reference",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <THEJOBSAPI_KEY> (REST). MCP: OAuth, select an active key.",
+    "mcp": {
+      "type": "official",
+      "url": "https://thejobsapi.com/mcp/oauth",
+      "maintainer": "vendor",
+      "remote_url": "https://thejobsapi.com/mcp/oauth",
+      "source_url": "https://thejobsapi.com/docs/mcp",
+      "checked_at": "2027-01-01"
+    },
+    "free_tier": "free daily US demo (500 postings, no key). Full API trial: 10,000 jobs over 14 days, no card required.",
+    "sdk": [],
+    "openapi": "https://thejobsapi.com/openapi.json",
+    "llms_txt": "https://thejobsapi.com/llms.txt",
+    "desc_en": "Search by job title and city, compare hiring across countries and read employers’ requirements.",
+    "desc_pl": "Wyszukuj oferty pracy według stanowiska i miasta, porównuj rekrutację w różnych krajach i sprawdzaj wymagania w oryginalnych ogłoszeniach.",
+    "notes": "One country per search. REST and MCP share plan limits. Try https://api.thejobsapi.com/v1/demo/jobs?limit=3",
+    "verified": "2027-01-01"
+  },
+  {
     "id": "wikidata",
     "name": "Wikidata",
     "category": "knowledge-research",
