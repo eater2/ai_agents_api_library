@@ -2202,6 +2202,47 @@
     ]
   },
   {
+    "id": "aidata-broker",
+    "name": "AIData.Broker",
+    "category": "knowledge-research",
+    "homepage": "https://aidata.broker",
+    "docs": "https://aidata.broker/mcp-server",
+    "auth": "none",
+    "auth_hint": "Keyless for public benchmarks, Hugging Face dataset commercial-licence checks, and anonymized commercial supply catalog; optional Authorization: Bearer <key> unlocks full Market Data Licence tables",
+    "mcp": {
+      "type": "official",
+      "url": "https://aidata.broker/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://aidata.broker/mcp",
+      "source_url": "https://aidata.broker/.well-known/mcp.json",
+      "checked_at": "2027-01-01"
+    },
+    "free_tier": "Free keyless read access for dataset commercial-licence checks, supply catalog, and aggregate rates; optional paid Market Data Licence ($490/mo or $4,900/yr) for full row-level tables",
+    "sdk": [
+      "python"
+    ],
+    "openapi": "https://aidata.broker/datasets/openapi.json",
+    "llms_txt": "https://aidata.broker/llms.txt",
+    "desc_en": "Lets an agent check commercial AI training-data licences on Hugging Face datasets, verify pre-licensing supply schemas across 25 commercial tracks, and read aggregate AI training-data pricing via REST or remote MCP.",
+    "desc_pl": "Pozwala agentowi sprawdzać licencje komercyjne zbiorów danych na Hugging Face, weryfikować schematy prywatnych zbiorów danych w 25 kategoriach oraz odczytywać zagregowane ceny danych treningowych AI przez REST lub zdalny MCP.",
+    "notes": "Read-only keyless endpoints return aggregate benchmarks and public samples; full row-level market tables require a Market Data Licence Bearer key.",
+    "verified": "2027-01-01",
+    "free_plan": {
+      "kind": "free",
+      "requires_card": false,
+      "quota": "Unlimited keyless reads of public benchmarks, supply catalog, and HF dataset licence checks",
+      "period": "unlimited",
+      "source_url": "https://aidata.broker/mcp-server",
+      "checked_at": "2027-01-01"
+    },
+    "auth_scheme": {
+      "type": "none",
+      "source_url": "https://aidata.broker/.well-known/mcp.json",
+      "checked_at": "2027-01-01"
+    },
+    "base_url": "https://aidata.broker"
+  },
+  {
     "id": "arxiv-api",
     "name": "arXiv API",
     "category": "knowledge-research",
