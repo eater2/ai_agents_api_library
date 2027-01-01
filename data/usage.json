@@ -8716,5 +8716,15 @@
    "source_url": "https://lead-scorer.com/docs/mcp",
    "checked_at": "2026-12-13"
   }
+ },
+ "thejobsapi": {
+  "mcp_config": {
+   "url": "https://thejobsapi.com/mcp/oauth",
+   "headers": null,
+   "oauth": true,
+   "source_url": "https://thejobsapi.com/docs/mcp",
+   "docs_only": false,
+   "checked_at": "2027-01-01"
+  }
  }
 }
