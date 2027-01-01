@@ -16248,6 +16248,66 @@
     ]
   },
   {
+    "id": "xfeedapi",
+    "name": "XFeedAPI",
+    "category": "social-media",
+    "homepage": "https://xfeedapi.com",
+    "docs": "https://xfeedapi.com/docs",
+    "auth": "api_key",
+    "auth_hint": "X-API-Key: $XFEEDAPI_API_KEY or Authorization: Bearer $XFEEDAPI_API_KEY for REST and hosted MCP.",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.xfeedapi.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.xfeedapi.com/mcp",
+      "tools": [
+        "get_user_profile",
+        "get_user_tweets",
+        "search_tweets",
+        "get_tweets_by_ids",
+        "get_tweet_replies",
+        "get_user_followers",
+        "get_trends",
+        "get_list_tweets"
+      ],
+      "covers_full_api": false,
+      "source_url": "https://xfeedapi.com/docs/hosted-mcp",
+      "checked_at": "2026-12-19"
+    },
+    "free_tier": "trial: 5,000 credits for 14 days without a card, up to 20 searches per day",
+    "sdk": [
+      "python",
+      "typescript",
+      "go"
+    ],
+    "openapi": "https://xfeedapi.com/openapi.json",
+    "llms_txt": "https://xfeedapi.com/llms.txt",
+    "desc_en": "Search public X posts, read profiles and timelines, and retrieve replies to a post by ID.",
+    "desc_pl": "Wyszukuje publiczne wpisy w serwisie X, odczytuje profile i wpisy użytkowników oraz pobiera odpowiedzi na wpis o podanym identyfikatorze.",
+    "notes": "Independent provider. MCP tool discovery works anonymously. Calling a tool requires an API key and credits. The userName parameter takes a handle without @.",
+    "verified": "2026-12-19",
+    "free_plan": {
+      "kind": "trial",
+      "requires_card": false,
+      "quota": "5,000 credits valid for 14 days",
+      "period": "one_time",
+      "source_url": "https://xfeedapi.com/pricing",
+      "checked_at": "2026-12-19"
+    },
+    "auth_scheme": {
+      "type": "apiKey",
+      "in": "header",
+      "name": "X-API-Key",
+      "format": "X-API-Key: $XFEEDAPI_API_KEY",
+      "source_url": "https://xfeedapi.com/openapi.json",
+      "checked_at": "2026-12-19"
+    },
+    "base_url": "https://api.xfeedapi.com",
+    "operations": [
+      "social-data"
+    ]
+  },
+  {
     "id": "youtube-data-api",
     "name": "YouTube Data API",
     "category": "social-media",
