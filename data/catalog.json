@@ -15425,6 +15425,34 @@
     ]
   },
   {
+    "id": "linkedcamp",
+    "name": "LinkedCamp MCP",
+    "category": "crm-support-marketing",
+    "homepage": "https://www.linkedcamp.com/mcp",
+    "docs": "https://docs.linkedcamp.com/mcp/overview",
+    "auth": "api_key+oauth2",
+    "auth_hint": "X-Api-Key header or Authorization: Bearer <API key or OAuth access token>; OAuth 2.1 + PKCE",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.linkedcamp.com/mcp"
+    },
+    "free_tier": "paid only: plans from $79/month; MCP access requires the Pro or Agency plan",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://docs.linkedcamp.com/llms.txt",
+    "desc_en": "Lets an agent build LinkedIn and email outreach campaigns, manage leads, triage the unified inbox and pull reports from LinkedCamp.",
+    "desc_pl": "Pozwala agentowi tworzyć kampanie outreachowe na LinkedIn i e-mail, zarządzać leadami, przeglądać wspólną skrzynkę odbiorczą i pobierać raporty z LinkedCamp.",
+    "notes": "MCP access requires a LinkedCamp Pro or Agency plan.",
+    "verified": "2027-01-01",
+    "free_plan": {
+      "kind": "none",
+      "source_url": "https://www.linkedcamp.com/pricing",
+      "checked_at": "2027-01-01"
+    }
+  },
+  {
     "id": "mailchimp-marketing-api",
     "name": "Mailchimp Marketing API",
     "category": "crm-support-marketing",
