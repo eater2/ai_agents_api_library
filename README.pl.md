@@ -622,6 +622,7 @@ Inne czytelne maszynowo źródła, w których agenci mogą wyszukiwać narzędzi
 - [llms.txt convention / directory](https://llmstxt.org) — Otwarta konwencja pliku llms.txt w katalogu głównym witryny, dająca agentom zwięzłą mapę w Markdown kluczowych treści strony; społecznościowy katalog indeksuje opublikowane pliki, choć nie udostępnia API JSON. — machine-readable: <https://directory.llmstxt.cloud>
 - [Postman API Network](https://www.postman.com/explore) — Największa sieć publicznych kolekcji API udostępnianych na Postman, przeglądalna w sieci, lecz bez udokumentowanego publicznego API do programistycznego odkrywania.
 - [RapidAPI Hub (Nokia API Hub)](https://rapidapi.com) — Duży marketplace API firm trzecich z rosnącym wsparciem dla MCP dla agentów, lecz bez publicznego, niewymagającego uwierzytelniania punktu końcowego do masowego odkrywania.
+- [Agent Parts](https://agentparts.dev/data/) — Agent może bez klucza wyszukać przez API REST serwery MCP, które według dokumentacji obsługują OAuth i tryb tylko do odczytu w ramach tego samego połączenia, a następnie sprawdzić podane źródła. — machine-readable: <https://agentparts.dev/api/v1/tools>
 
 ## Współtworzenie
 

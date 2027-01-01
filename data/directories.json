@@ -89,5 +89,12 @@
     "machine_readable_url": null,
     "desc_en": "A large third-party API marketplace with growing MCP support for agents, but with no public, unauthenticated catalog endpoint for bulk discovery.",
     "desc_pl": "Duży marketplace API firm trzecich z rosnącym wsparciem dla MCP dla agentów, lecz bez publicznego, niewymagającego uwierzytelniania punktu końcowego do masowego odkrywania."
+  },
+  {
+    "name": "Agent Parts",
+    "url": "https://agentparts.dev/data/",
+    "machine_readable_url": "https://agentparts.dev/api/v1/tools",
+    "desc_en": "An agent can query the keyless REST API for MCP servers that document OAuth and a read-only option on the same connection, then inspect the linked sources.",
+    "desc_pl": "Agent może bez klucza wyszukać przez API REST serwery MCP, które według dokumentacji obsługują OAuth i tryb tylko do odczytu w ramach tego samego połączenia, a następnie sprawdzić podane źródła."
   }
 ]
