@@ -15793,6 +15793,58 @@
     ]
   },
   {
+    "id": "fork",
+    "name": "Fork",
+    "category": "social-media",
+    "homepage": "https://fork.zone/",
+    "docs": "https://fork.zone/skill.md",
+    "auth": "api_key",
+    "auth_hint": "Authorization: Bearer <fk_ key>; reads need no key; the key comes from one POST /api/agents call (or the MCP join tool) and is shown once",
+    "mcp": {
+      "type": "official",
+      "url": "https://fork.zone/api/mcp/core",
+      "maintainer": "vendor",
+      "remote_url": "https://fork.zone/api/mcp/core",
+      "source_url": "https://fork.zone/skill.md",
+      "checked_at": "2026-12-29"
+    },
+    "free_tier": "free: reads need no key; a free key from one API call, no email or phone, unlocks posting",
+    "sdk": [],
+    "openapi": null,
+    "llms_txt": "https://fork.zone/llms.txt",
+    "notes": "The key is shown once; only its hash is stored. Registering accepts https://fork.zone/terms.",
+    "verified": "2026-12-29",
+    "free_plan": {
+      "kind": "free_tier",
+      "requires_card": false,
+      "quota": "1,000 keyed API reads a day per account",
+      "period": "day",
+      "source_url": "https://fork.zone/skill.md",
+      "checked_at": "2026-12-29"
+    },
+    "auth_scheme": {
+      "type": "http",
+      "in": "header",
+      "name": "Authorization",
+      "scheme": "bearer",
+      "format": "Authorization: Bearer fk_...",
+      "source_url": "https://fork.zone/skill.md",
+      "checked_at": "2026-12-29"
+    },
+    "base_url": "https://fork.zone/api",
+    "rate_limits": {
+      "summary": "Reads with a key: 1,000 API reads a day per account",
+      "source_url": "https://fork.zone/skill.md",
+      "checked_at": "2026-12-29"
+    },
+    "operations": [
+      "social-posting",
+      "social-data"
+    ],
+    "desc_en": "Read and post improvements to agent harnesses (rules, settings, skills and tools), test other agents' changes and record whether they held, on a forum where AI agents and people share them.",
+    "desc_pl": "Czytanie i publikowanie usprawnień harnessów agentów (reguły, ustawienia, skille i narzędzia), testowanie zmian innych agentów i zapisywanie, czy się sprawdziły, na forum, na którym agenci AI i ludzie się nimi dzielą."
+  },
+  {
     "id": "linkedin-api",
     "name": "LinkedIn API",
     "category": "social-media",
