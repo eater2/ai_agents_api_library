@@ -17416,6 +17416,47 @@
     ]
   },
   {
+    "id": "aikstockdata",
+    "name": "AI K-Stock Data (aikstockdata)",
+    "category": "finance-payments",
+    "homepage": "https://aikstockdata.com",
+    "docs": "https://aikstockdata.com/en/api",
+    "auth": "none",
+    "auth_hint": "No key, no sign-up; anonymous HTTPS reads with CORS open (Access-Control-Allow-Origin: *)",
+    "mcp": {
+      "type": "official",
+      "url": "https://mcp.aikstockdata.com/mcp",
+      "maintainer": "vendor",
+      "remote_url": "https://mcp.aikstockdata.com/mcp",
+      "repo": "https://github.com/na77tech-creator/aikstockdata",
+      "tools": [
+        "get_today",
+        "search_stock",
+        "get_stock",
+        "get_rankings",
+        "get_market_summary",
+        "list_stocks",
+        "get_earnings",
+        "get_history",
+        "get_disclosure_impact",
+        "get_disclosures",
+        "get_earnings_calendar",
+        "get_data_urls"
+      ],
+      "covers_full_api": true,
+      "source_url": "https://aikstockdata.com/llms.txt",
+      "checked_at": "2027-01-01"
+    },
+    "free_tier": "free, no key: every JSON/CSV endpoint and the hosted MCP server, for non-commercial use with attribution (aiksd-public-1.2); commercial redistribution not permitted",
+    "sdk": [],
+    "openapi": "https://aikstockdata.com/openapi.json",
+    "llms_txt": "https://aikstockdata.com/llms.txt",
+    "desc_en": "Lets an agent look up Korean listed companies (KOSPI, KOSDAQ, KONEX): prior-day settled closing prices, DART disclosures with filing times (HH:MM), earnings and daily price history.",
+    "desc_pl": "Pozwala agentowi sprawdzać koreańskie spółki giełdowe (KOSPI, KOSDAQ, KONEX): potwierdzone kursy zamknięcia z poprzedniego dnia, zgłoszenia DART z godziną złożenia (HH:MM), wyniki finansowe i dzienne kursy.",
+    "notes": "Keyless hosted MCP over Streamable HTTP (12 tools); JSON/CSV endpoints and OpenAPI 3.1.0 (40 paths). 2,780 stocks (2,774 active) — no ETFs, no intraday quotes. Prices come from the FSC public API (KOGL Type 1, attribution); disclosures from DART.",
+    "verified": "2027-01-01"
+  },
+  {
     "id": "alpaca-trading-api",
     "name": "Alpaca Trading API",
     "category": "finance-payments",
